@@ -786,13 +786,13 @@
       <div class="mach-card">
         <a href="mru.html" class="mach-card-link">
         <h3>MRU</h3>
-        <div class="mach-formula"><span class="var-tip" data-grupo="mecanica" data-var="d" onclick="mostrarVariable(this)">d</span> = <span class="var-tip" data-grupo="mecanica" data-var="d₀" onclick="mostrarVariable(this)">d₀</span> + <span class="var-tip" data-grupo="mecanica" data-var="v" onclick="mostrarVariable(this)">v</span>·<span class="var-tip" data-grupo="mecanica" data-var="t" onclick="mostrarVariable(this)">t</span></div>
+        <div class="mach-formula"><span class="var-tip" data-grupo="mecanica" data-var="d" onclick="mostrarVariable(this)">d</span> = <span class="var-tip" data-grupo="mecanica" data-var="v" onclick="mostrarVariable(this)">v</span>·<span class="var-tip" data-grupo="mecanica" data-var="t" onclick="mostrarVariable(this)">t</span></div>
       
         </a>
         <span class="ejemplo-rapido-btn" onclick="toggleEjemplo(event, 'ej-mru')"> Ejemplo rápido</span>
         <div class="ejemplo-rapido-panel" id="ej-mru">
-          <div class="er-fila"><span class="er-etiqueta">Datos</span><span>v=8 m/s, t=5 s, d₀=0</span></div>
-          <div class="er-fila"><span class="er-etiqueta">Fórmula</span><span>x = d₀ + v·t</span></div>
+          <div class="er-fila"><span class="er-etiqueta">Datos</span><span>v=8 m/s, t=5 s</span></div>
+          <div class="er-fila"><span class="er-etiqueta">Fórmula</span><span>d = v·t</span></div>
           <div class="er-fila"><span class="er-etiqueta">Resultado</span><span class="er-resultado">d = 40 m</span></div>
           <a href="mru.html" class="er-link">Ver ejemplo completo →</a>
         </div>
@@ -801,7 +801,7 @@
         <a href="mruv.html" class="mach-card-link">
         <h3>MRUV</h3>
         <div class="mach-formula"><span class="var-tip" data-grupo="mecanica" data-var="vf" onclick="mostrarVariable(this)">v<sub>f</sub></span> = <span class="var-tip" data-grupo="mecanica" data-var="vi" onclick="mostrarVariable(this)">v<sub>i</sub></span> + <span class="var-tip" data-grupo="mecanica" data-var="a" onclick="mostrarVariable(this)">a</span>·<span class="var-tip" data-grupo="mecanica" data-var="t" onclick="mostrarVariable(this)">t</span></div>
-        <div class="mach-formula"><span class="var-tip" data-grupo="mecanica" data-var="d" onclick="mostrarVariable(this)">d</span> = <span class="var-tip" data-grupo="mecanica" data-var="d₀" onclick="mostrarVariable(this)">d₀</span> + <span class="var-tip" data-grupo="mecanica" data-var="vi" onclick="mostrarVariable(this)">v<sub>i</sub></span>·<span class="var-tip" data-grupo="mecanica" data-var="t" onclick="mostrarVariable(this)">t</span> + ½at²</div>
+        <div class="mach-formula"><span class="var-tip" data-grupo="mecanica" data-var="d" onclick="mostrarVariable(this)">d</span> = <span class="var-tip" data-grupo="mecanica" data-var="vi" onclick="mostrarVariable(this)">v<sub>i</sub></span>·<span class="var-tip" data-grupo="mecanica" data-var="t" onclick="mostrarVariable(this)">t</span> + ½at²</div>
       
         </a>
         <span class="ejemplo-rapido-btn" onclick="toggleEjemplo(event, 'ej-mruv')"> Ejemplo rápido</span>
@@ -1512,7 +1512,6 @@
   const VAR_DICT = {
     mecanica: {
       'd': {nombre:'Distancia final', unidad:'m', def:'A qué distancia del punto de partida está el objeto al final del movimiento.'},
-      'd₀': {nombre:'Distancia inicial', unidad:'m', def:'A qué distancia estaba el objeto cuando arrancó.'},
       'vi': {nombre:'Velocidad inicial', unidad:'m/s', def:'La velocidad del objeto al arrancar.'},
       'vf': {nombre:'Velocidad final', unidad:'m/s', def:'La velocidad del objeto al terminar el movimiento.'},
       'v': {nombre:'Velocidad', unidad:'m/s', def:'Qué tan rápido se mueve un objeto y hacia dónde.'},
