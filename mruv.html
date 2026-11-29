@@ -757,25 +757,25 @@
     <div class="card" data-tag="Concepto">
       <h2>¿Qué es el MRUV?</h2>
       <p>Es el movimiento en línea recta donde la velocidad cambia de forma constante en el tiempo, porque hay una aceleración que no varía. A diferencia del MRU (velocidad constante), acá el objeto acelera o frena siempre al mismo ritmo.</p>
-      <div class="formula-box"><span class="term-3">v</span> = <span class="term-2">v₀</span> + <span class="term-5">a</span>·<span class="term-4">t</span></div>
-      <div class="formula-box"><span class="term-1">x</span> = <span class="term-2">x₀</span> + <span class="term-2">v₀</span>·<span class="term-4">t</span> + ½·<span class="term-5">a</span>·<span class="term-4">t</span>²</div>
+      <div class="formula-box"><span class="term-3">v<sub>f</sub></span> = <span class="term-2">v<sub>i</sub></span> + <span class="term-5">a</span>·<span class="term-4">t</span></div>
+      <div class="formula-box"><span class="term-1">d</span> = <span class="term-2">d₀</span> + <span class="term-2">v<sub>i</sub></span>·<span class="term-4">t</span> + ½·<span class="term-5">a</span>·<span class="term-4">t</span>²</div>
       <div class="formula-leyenda">
         <div class="leyenda-item"><span class="swatch swatch-3"></span> <strong class="term-3">v</strong> = velocidad final — en m/s</div>
-        <div class="leyenda-item"><span class="swatch swatch-2"></span> <strong class="term-2">v₀</strong> = velocidad inicial — en m/s</div>
+        <div class="leyenda-item"><span class="swatch swatch-2"></span> <strong class="term-2">v<sub>i</sub></strong> = velocidad inicial — en m/s</div>
         <div class="leyenda-item"><span class="swatch swatch-5"></span> <strong class="term-5">a</strong> = aceleración — en m/s² (cuánto cambia la velocidad cada segundo)</div>
         <div class="leyenda-item"><span class="swatch swatch-4"></span> <strong class="term-4">t</strong> = tiempo — en segundos (s)</div>
-        <div class="leyenda-item"><span class="swatch swatch-1"></span> <strong class="term-1">x</strong> = posición final — en metros (m)</div>
+        <div class="leyenda-item"><span class="swatch swatch-1"></span> <strong class="term-1">d</strong> = distancia final — en metros (m)</div>
       </div>
       <div class="analogia">
         <span class="analogia-tag">Cómo reconocer los datos en un problema</span>
-        La unidad delata a cada dato: <strong>m/s</strong> es velocidad, <strong>m/s²</strong> es aceleración, <strong>s</strong> solo (sin nada más) es tiempo. Si el problema dice "parte del reposo", eso significa v₀=0. Si dice "frena", la aceleración va con signo negativo, porque va en contra del movimiento.
+        La unidad delata a cada dato: <strong>m/s</strong> es velocidad, <strong>m/s²</strong> es aceleración, <strong>s</strong> solo (sin nada más) es tiempo. Si el problema dice "parte del reposo", eso significa v<sub>i</sub>=0. Si dice "frena", la aceleración va con signo negativo, porque va en contra del movimiento.
       </div>
     </div>
 
     <div class="card" data-tag="Calculadora">
       <h2>Calcula velocidad y distancia</h2>
       <div class="calc-grid">
-        <div class="field"><label>Velocidad inicial v₀ (m/s)</label><input type="number" id="b-v0" value="0"></div>
+        <div class="field"><label>Velocidad inicial v<sub>i</sub> (m/s)</label><input type="number" id="b-v0" value="0"></div>
         <div class="field"><label>Aceleración a (m/s²)</label><input type="number" id="b-a" value="2"></div>
         <div class="field"><label>Tiempo t (s)</label><input type="number" id="b-t" value="5"></div>
       </div>
@@ -791,7 +791,7 @@
           <canvas id="mruv-graf-canvas" width="560" height="360"></canvas>
         </div>
         <div class="manip-readout" id="mruv-graf-readout">a = 1.00 m/s²</div>
-        <div class="manip-hint">Arrastra el punto naranja (parte del reposo, v₀=0)</div>
+        <div class="manip-hint">Arrastra el punto naranja (parte del reposo, v<sub>i</sub>=0)</div>
       </div>
     </div>
 
@@ -802,8 +802,8 @@
         <canvas id="sim-canvas-basico" width="680" height="140"></canvas>
         <div class="modsim-stats">
           <div class="modsim-stat"><span id="sim-t-basico">t = 0.0 s</span></div>
-          <div class="modsim-stat"><span id="sim-v-basico">v = 0.0 m/s</span></div>
-          <div class="modsim-stat"><span id="sim-x-basico">x = 0.0 m</span></div>
+          <div class="modsim-stat"><span id="sim-v-basico">vf = 0.0 m/s</span></div>
+          <div class="modsim-stat"><span id="sim-x-basico">d = 0.0 m</span></div>
         </div>
       </div>
       <button class="calc-btn" id="sim-btn-basico" onclick="toggleSim('basico')">▶ Reproducir</button>
@@ -822,39 +822,39 @@
         <div class="resolucion-bloque datos">
           <p class="resolucion-label"><span class="num-badge">1</span>Datos</p>
           <ul class="datos-lista">
-            <li><span class="dato-simbolo term-2">v₀</span><span class="dato-nombre">velocidad inicial ("parte del reposo" significa que arranca en 0)</span><span class="dato-valor term-2">0 m/s</span></li>
+            <li><span class="dato-simbolo term-2">v<sub>i</sub></span><span class="dato-nombre">velocidad inicial ("parte del reposo" significa que arranca en 0)</span><span class="dato-valor term-2">0 m/s</span></li>
             <li><span class="dato-simbolo term-5">a</span><span class="dato-nombre">aceleración (dice "m/s²" — esa unidad confirma que es aceleración)</span><span class="dato-valor term-5">2 m/s²</span></li>
             <li><span class="dato-simbolo term-4">t</span><span class="dato-nombre">tiempo (dice "segundos")</span><span class="dato-valor term-4">5 s</span></li>
           </ul>
         </div>
         <div class="resolucion-bloque formula-usada">
           <p class="resolucion-label"><span class="num-badge">2</span>Fórmula utilizada</p>
-          <div class="formula-box" style="margin:0 0 8px;"><span class="term-3">v</span> = <span class="term-2">v₀</span> + <span class="term-5">a</span>·<span class="term-4">t</span></div>
-          <div class="formula-box" style="margin:0;"><span class="term-1">x</span> = <span class="term-2">v₀</span>·<span class="term-4">t</span> + ½·<span class="term-5">a</span>·<span class="term-4">t</span>²</div>
+          <div class="formula-box" style="margin:0 0 8px;"><span class="term-3">v<sub>f</sub></span> = <span class="term-2">v<sub>i</sub></span> + <span class="term-5">a</span>·<span class="term-4">t</span></div>
+          <div class="formula-box" style="margin:0;"><span class="term-1">d</span> = <span class="term-2">v<sub>i</sub></span>·<span class="term-4">t</span> + ½·<span class="term-5">a</span>·<span class="term-4">t</span>²</div>
         </div>
         <div class="resolucion-bloque pasos">
           <p class="resolucion-label"><span class="num-badge">3</span>Resolución</p>
           <div class="paso-r">
             <span class="paso-r-titulo">Reemplazo cada incógnita por su dato (velocidad)</span>
-            <span class="term-3">v</span> = <span class="term-2">0 m/s</span> + <span class="term-5">2 m/s²</span> · <span class="term-4">5 s</span>
+            <span class="term-3">v<sub>f</sub></span> = <span class="term-2">0 m/s</span> + <span class="term-5">2 m/s²</span> · <span class="term-4">5 s</span>
           </div>
           <div class="paso-r">
             <span class="paso-r-titulo">Resuelvo la ecuación (velocidad)</span>
-            v = 0 + 10 m/s = <strong>10 m/s</strong>
+            v<sub>f</sub> = 0 + 10 m/s = <strong>10 m/s</strong>
           </div>
           <div class="paso-r">
             <span class="paso-r-titulo">Reemplazo cada incógnita por su dato (distancia)</span>
-            <span class="term-1">x</span> = <span class="term-2">0 m/s</span>·<span class="term-4">5 s</span> + ½·<span class="term-5">2 m/s²</span>·(<span class="term-4">5 s</span>)²
+            <span class="term-1">d</span> = <span class="term-2">0 m/s</span>·<span class="term-4">5 s</span> + ½·<span class="term-5">2 m/s²</span>·(<span class="term-4">5 s</span>)²
           </div>
           <div class="paso-r">
             <span class="paso-r-titulo">Resuelvo la ecuación (distancia)</span>
-            x = 0 + 0.5×2×25 = <strong>25 m</strong>
+            d = 0 + 0.5×2×25 = <strong>25 m</strong>
           </div>
           <div class="aviso-unidades"><strong>Ojo con las unidades:</strong> m/s² × s² = m — por eso la distancia siempre da en metros, no en m/s.</div>
         </div>
         <div class="resolucion-bloque respuesta">
           <p class="resolucion-label"><span class="num-badge">4</span>Respuesta</p>
-          <p>El auto llega a <span class="term-3">v = 10 m/s</span> y recorrió <span class="term-1">x = 25 m</span></p>
+          <p>El auto llega a <span class="term-3">v<sub>f</sub> = 10 m/s</span> y recorrió <span class="term-1">d = 25 m</span></p>
         </div>
       </div>
     </div>
@@ -872,14 +872,14 @@
     <div class="card exercises" data-tag="Ejercicios">
       <h2>Ejercicios con respuesta</h2>
       <ol>
-        <li>Una moto parte con v₀ = 4 m/s y acelera a 3 m/s² durante 4 s. ¿Qué velocidad alcanza?
-          <details><summary>Ver respuesta</summary>v = 4 + 3×4 = 16 m/s</details>
+        <li>Una moto parte con v<sub>i</sub> = 4 m/s y acelera a 3 m/s² durante 4 s. ¿Qué velocidad alcanza?
+          <details><summary>Ver respuesta</summary>v<sub>f</sub> = 4 + 3×4 = 16 m/s</details>
         </li>
         <li>Un ciclista frena de 10 m/s a razón de −2 m/s² durante 3 s. ¿Cuál es su velocidad final?
-          <details><summary>Ver respuesta</summary>v = 10 + (−2)×3 = 4 m/s</details>
+          <details><summary>Ver respuesta</summary>v<sub>f</sub> = 10 + (−2)×3 = 4 m/s</details>
         </li>
         <li>Un cuerpo parte del reposo y acelera a 4 m/s² durante 6 s. ¿Qué distancia recorre?
-          <details><summary>Ver respuesta</summary>x = 0 + 0×6 + ½×4×6² = 72 m</details>
+          <details><summary>Ver respuesta</summary>d = 0 + 0×6 + ½×4×6² = 72 m</details>
         </li>
       </ol>
     </div>
@@ -892,14 +892,14 @@
     <div class="card" data-tag="Concepto">
       <h2>Ecuación complementaria y movimiento en dos tramos</h2>
       <p>Cuando no conoces el tiempo, usas la ecuación que relaciona velocidad y distancia directamente. También es común encontrar problemas de dos tramos, donde el objeto acelera y después frena, o cambia de aceleración a mitad de recorrido.</p>
-      <div class="formula-box">v² = v₀² + 2·a·(x − x₀)</div>
+      <div class="formula-box">v<sub>f</sub>² = v<sub>i</sub>² + 2·a·(d − d₀)</div>
       <p class="var-list">Útil cuando el dato que falta es el tiempo, y tienes velocidad inicial, final y aceleración o distancia.</p>
     </div>
 
     <div class="card" data-tag="Calculadora">
       <h2>Calcula distancia sin conocer el tiempo</h2>
       <div class="calc-grid">
-        <div class="field"><label>Velocidad inicial v₀ (m/s)</label><input type="number" id="a-v0" value="0"></div>
+        <div class="field"><label>Velocidad inicial v<sub>i</sub> (m/s)</label><input type="number" id="a-v0" value="0"></div>
         <div class="field"><label>Velocidad final v (m/s)</label><input type="number" id="a-v" value="20"></div>
         <div class="field"><label>Aceleración a (m/s²)</label><input type="number" id="a-a" value="4"></div>
       </div>
@@ -914,8 +914,8 @@
         <canvas id="sim-canvas-avanzado" width="680" height="140"></canvas>
         <div class="modsim-stats">
           <div class="modsim-stat"><span id="sim-t-avanzado">t = 0.0 s</span></div>
-          <div class="modsim-stat"><span id="sim-v-avanzado">v = 0.0 m/s</span></div>
-          <div class="modsim-stat"><span id="sim-x-avanzado">x = 0.0 m</span></div>
+          <div class="modsim-stat"><span id="sim-v-avanzado">vf = 0.0 m/s</span></div>
+          <div class="modsim-stat"><span id="sim-x-avanzado">d = 0.0 m</span></div>
         </div>
       </div>
       <button class="calc-btn" id="sim-btn-avanzado" onclick="toggleSim('avanzado')">▶ Reproducir</button>
@@ -932,9 +932,9 @@
       <div class="example">
         <p><strong>Un tren parte del reposo y acelera a 1.5 m/s² hasta alcanzar 30 m/s. Después frena a razón de −3 m/s² hasta detenerse. ¿Qué distancia total recorre?</strong></p>
         <p><em>Tramo 1 (aceleración):</em><br>
-        v² = v₀² + 2·a·x → 30² = 0² + 2×1.5×x → x₁ = 300 m</p>
+        v<sub>f</sub>² = v<sub>i</sub>² + 2·a·d → 30² = 0² + 2×1.5×d → d₁ = 300 m</p>
         <p><em>Tramo 2 (frenado):</em><br>
-        0² = 30² + 2×(−3)×x → x₂ = 150 m</p>
+        0² = 30² + 2×(−3)×d → d₂ = 150 m</p>
         <p>Distancia total = 300 + 150 = <strong>450 m</strong></p>
       </div>
     </div>
@@ -943,10 +943,10 @@
       <h2>Ejercicios con respuesta</h2>
       <ol>
         <li>Un cohete acelera desde 0 hasta 100 m/s con a = 5 m/s². ¿Qué distancia recorre?
-          <details><summary>Ver respuesta</summary>100² = 0 + 2×5×x → x = 1000 m</details>
+          <details><summary>Ver respuesta</summary>100² = 0 + 2×5×d → d = 1000 m</details>
         </li>
         <li>Un avión aterriza a 80 m/s y frena a −4 m/s² hasta detenerse. ¿Cuánta pista necesita?
-          <details><summary>Ver respuesta</summary>0 = 80² + 2×(−4)×x → x = 800 m</details>
+          <details><summary>Ver respuesta</summary>0 = 80² + 2×(−4)×d → d = 800 m</details>
         </li>
         <li>Un objeto pasa de 5 m/s a 25 m/s recorriendo 60 m. ¿Cuál fue su aceleración?
           <details><summary>Ver respuesta</summary>25² = 5² + 2×a×60 → a = (625−25)/120 = 5 m/s²</details>
@@ -963,7 +963,7 @@
     <h3>¿Qué significa una aceleración negativa?</h3>
     <p>Que el objeto frena (desacelera) si va en la misma dirección que su velocidad, o que acelera en sentido contrario al que se mueve.</p>
     <h3>¿Cómo sé qué fórmula usar?</h3>
-    <p>Si tienes el tiempo, usa v = v₀ + a·t y x = x₀ + v₀·t + ½·a·t². Si no tienes el tiempo pero sí las velocidades y la distancia (o la aceleración), usa v² = v₀² + 2·a·(x − x₀).</p>
+    <p>Si tienes el tiempo, usa v<sub>f</sub> = v<sub>i</sub> + a·t y d = d₀ + v<sub>i</sub>·t + ½·a·t². Si no tienes el tiempo pero sí las velocidades y la distancia (o la aceleración), usa v<sub>f</sub>² = v<sub>i</sub>² + 2·a·(d − d₀).</p>
   </div>
 
   <div class="related">
@@ -1039,7 +1039,7 @@
       ctx.beginPath(); ctx.moveTo(padL,padT); ctx.lineTo(padL,padT+plotH); ctx.stroke();
       ctx.font = '12px JetBrains Mono'; ctx.fillStyle = '#1C2733';
       ctx.fillText('t (s)', padL+plotW-24, padT+plotH+16);
-      ctx.fillText('x (m)', padL-40, padT+10);
+      ctx.fillText('d (m)', padL-40, padT+10);
 
       // x = 0.5 * a * t², partiendo del reposo (v0=0) — a se despeja del punto arrastrado
       const a = (2*punto.x) / (punto.t*punto.t);
@@ -1125,7 +1125,7 @@
     const v = v0 + a*t;
     const x = v0*t + 0.5*a*t*t;
     const out = document.getElementById('b-readout');
-    out.innerText = `v = ${v0} + ${a}×${t} = ${v.toFixed(2)} m/s\nx = ${v0}×${t} + ½×${a}×${t}² = ${x.toFixed(2)} m`;
+    out.innerText = `vf = ${v0} + ${a}×${t} = ${v.toFixed(2)} m/s\nd = ${v0}×${t} + ½×${a}×${t}² = ${x.toFixed(2)} m`;
     out.classList.add('show');
   }
 
@@ -1140,7 +1140,7 @@
     }
     const x = (v*v - v0*v0) / (2*a);
     const out = document.getElementById('a-readout');
-    out.innerText = `x = (${v}² − ${v0}²) / (2×${a}) = ${x.toFixed(2)} m`;
+    out.innerText = `d = (${v}² − ${v0}²) / (2×${a}) = ${x.toFixed(2)} m`;
     out.classList.add('show');
   }
 
@@ -1243,8 +1243,8 @@
     drawTrack(ctx, canvas.width, canvas.height, s.xMax, x/s.xMax, icon);
 
     document.getElementById(isBasico?'sim-t-basico':'sim-t-avanzado').innerText = `t = ${s.t.toFixed(1)} s`;
-    document.getElementById(isBasico?'sim-v-basico':'sim-v-avanzado').innerText = `v = ${v.toFixed(1)} m/s`;
-    document.getElementById(isBasico?'sim-x-basico':'sim-x-avanzado').innerText = `x = ${x.toFixed(1)} m`;
+    document.getElementById(isBasico?'sim-v-basico':'sim-v-avanzado').innerText = `vf = ${v.toFixed(1)} m/s`;
+    document.getElementById(isBasico?'sim-x-basico':'sim-x-avanzado').innerText = `d = ${x.toFixed(1)} m`;
 
     if(s.t < s.tMax){
       requestAnimationFrame((n)=>simFrame(level,n));

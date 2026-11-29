@@ -794,10 +794,10 @@
     <div class="card" data-tag="Concepto">
       <h2>¿Qué es el MRU?</h2>
       <p>Es el movimiento en línea recta a velocidad constante: ni acelera ni frena. Esto pasa cuando la fuerza neta sobre el objeto es cero — por la Primera Ley de Newton, un objeto en movimiento sigue así a menos que algo lo empuje o lo frene.</p>
-      <div class="formula-box"><span class="term-1">x</span> = <span class="term-2">x₀</span> + <span class="term-3">v</span>·<span class="term-4">t</span></div>
+      <div class="formula-box"><span class="term-1">d</span> = <span class="term-2">d₀</span> + <span class="term-3">v</span>·<span class="term-4">t</span></div>
       <div class="formula-leyenda">
-        <div class="leyenda-item"><span class="swatch swatch-1"></span> <strong class="term-1">x</strong> = posición final — dónde termina, medida en metros (m)</div>
-        <div class="leyenda-item"><span class="swatch swatch-2"></span> <strong class="term-2">x₀</strong> = posición inicial — dónde arranca, en metros (m)</div>
+        <div class="leyenda-item"><span class="swatch swatch-1"></span> <strong class="term-1">d</strong> = distancia final — dónde termina, medida en metros (m)</div>
+        <div class="leyenda-item"><span class="swatch swatch-2"></span> <strong class="term-2">d₀</strong> = distancia inicial — dónde arranca, en metros (m)</div>
         <div class="leyenda-item"><span class="swatch swatch-3"></span> <strong class="term-3">v</strong> = velocidad (constante) — en metros por segundo (m/s)</div>
         <div class="leyenda-item"><span class="swatch swatch-4"></span> <strong class="term-4">t</strong> = tiempo transcurrido — en segundos (s)</div>
       </div>
@@ -830,7 +830,7 @@
 
     <div class="card" data-tag="Manipulable">
       <h2>Arrastra el punto final de la recta y mira cómo cambia la velocidad</h2>
-      <p style="color:var(--ink-soft);font-size:14.5px;">En un gráfico posición-tiempo, el MRU siempre es una línea recta — arrastrar el punto cambia la inclinación (la velocidad) en vivo. Cuanto más inclinada, más rápido se mueve.</p>
+      <p style="color:var(--ink-soft);font-size:14.5px;">En un gráfico distancia-tiempo, el MRU siempre es una línea recta — arrastrar el punto cambia la inclinación (la velocidad) en vivo. Cuanto más inclinada, más rápido se mueve.</p>
       <div class="manip-box modsim">
         <div class="manip-canvas-wrap">
           <canvas id="mru-graf-canvas" width="560" height="360"></canvas>
@@ -848,7 +848,7 @@
         <div class="modsim-stats">
           <div class="modsim-stat"><span id="sim-t-basico">t = 0.0 s</span></div>
           <div class="modsim-stat"><span id="sim-v-basico">v = 0.0 m/s</span></div>
-          <div class="modsim-stat"><span id="sim-x-basico">x = 0.0 m</span></div>
+          <div class="modsim-stat"><span id="sim-x-basico">d = 0.0 m</span></div>
         </div>
       </div>
       <button class="calc-btn" id="sim-btn-basico" onclick="toggleSim('basico')">▶ Reproducir</button>
@@ -869,39 +869,39 @@
           <ul class="datos-lista">
             <li><span class="dato-simbolo term-3">v</span><span class="dato-nombre">velocidad (dice "m/s" — esa unidad confirma que es velocidad)</span><span class="dato-valor term-3">8 m/s</span></li>
             <li><span class="dato-simbolo term-4">t</span><span class="dato-nombre">tiempo (dice "segundos" — esa unidad confirma que es tiempo)</span><span class="dato-valor term-4">5 s</span></li>
-            <li><span class="dato-simbolo term-2">x₀</span><span class="dato-nombre">posición inicial (no la menciona → arranca desde 0)</span><span class="dato-valor term-2">0 m</span></li>
+            <li><span class="dato-simbolo term-2">d₀</span><span class="dato-nombre">distancia inicial (no la menciona → arranca desde 0)</span><span class="dato-valor term-2">0 m</span></li>
           </ul>
         </div>
         <div class="resolucion-bloque formula-usada">
           <p class="resolucion-label"><span class="num-badge">2</span>Fórmula utilizada</p>
-          <div class="formula-box" style="margin:0;"><span class="term-1">x</span> = <span class="term-2">x₀</span> + <span class="term-3">v</span>·<span class="term-4">t</span></div>
+          <div class="formula-box" style="margin:0;"><span class="term-1">d</span> = <span class="term-2">d₀</span> + <span class="term-3">v</span>·<span class="term-4">t</span></div>
         </div>
         <div class="resolucion-bloque pasos">
           <p class="resolucion-label"><span class="num-badge">3</span>Resolución</p>
           <div class="paso-r">
             <span class="paso-r-titulo">Reemplazo cada incógnita por su dato</span>
-            <span class="term-1">x</span> = <span class="term-2">0 m</span> + <span class="term-3">8 m/s</span> · <span class="term-4">5 s</span>
+            <span class="term-1">d</span> = <span class="term-2">0 m</span> + <span class="term-3">8 m/s</span> · <span class="term-4">5 s</span>
           </div>
           <div class="paso-r">
             <span class="paso-r-titulo">Resuelvo la ecuación</span>
-            x = 0 m + 40 m = <strong>40 m</strong>
+            d = 0 m + 40 m = <strong>40 m</strong>
           </div>
           <div class="aviso-unidades"><strong>Ojo con las unidades:</strong> m/s × s = m — el "s" se cancela y queda solo metros, que es la unidad correcta para una distancia.</div>
         </div>
         <div class="resolucion-bloque respuesta">
           <p class="resolucion-label"><span class="num-badge">4</span>Respuesta</p>
-          <p>El tren recorre <span class="term-1">x = 40 m</span></p>
+          <p>El tren recorre <span class="term-1">d = 40 m</span></p>
         </div>
       </div>
-      <p style="color:var(--ink-soft);font-size:14px;margin-top:10px;">Como la velocidad no cambia, la distancia crece siempre al mismo ritmo — por eso la gráfica de posición contra tiempo es una línea recta.</p>
+      <p style="color:var(--ink-soft);font-size:14px;margin-top:10px;">Como la velocidad no cambia, la distancia crece siempre al mismo ritmo — por eso la gráfica de distancia contra tiempo es una línea recta.</p>
     </div>
 
     <div class="card errores" data-tag="Errores frecuentes">
       <h2>Errores frecuentes</h2>
       <h3>Mezclar las unidades sin convertir</h3>
       <p>Si la velocidad está en km/h y el tiempo en segundos, el resultado sale mal si no conviertes todo al mismo sistema antes de reemplazar en la fórmula (generalmente, todo a metros y segundos).</p>
-      <h3>Olvidarse de la posición inicial</h3>
-      <p>Si el problema dice que el objeto arranca desde una posición distinta de cero (por ejemplo, "un auto que ya estaba en el kilómetro 3"), hay que sumar ese valor — no se puede asumir x₀=0 siempre.</p>
+      <h3>Olvidarse de la distancia inicial</h3>
+      <p>Si el problema dice que el objeto arranca desde una distancia distinta de cero (por ejemplo, "un auto que ya estaba en el kilómetro 3"), hay que sumar ese valor — no se puede asumir d₀=0 siempre.</p>
       <h3>Confundir velocidad con distancia</h3>
       <p>Un número con unidad m/s es una velocidad, no una distancia — fíjate siempre en la unidad antes de decidir dónde va cada dato en la fórmula.</p>
     </div>
@@ -910,13 +910,13 @@
       <h2>Ejercicios con respuesta</h2>
       <ol>
         <li>Un ciclista va a 6 m/s durante 10 s. ¿Qué distancia recorre?
-          <details><summary>Ver respuesta</summary>x = 6×10 = 60 m</details>
+          <details><summary>Ver respuesta</summary>d = 6×10 = 60 m</details>
         </li>
         <li>Un colectivo recorre 150 m en 30 s a velocidad constante. ¿A qué velocidad iba?
-          <details><summary>Ver respuesta</summary>v = x/t = 150/30 = 5 m/s</details>
+          <details><summary>Ver respuesta</summary>v = d/t = 150/30 = 5 m/s</details>
         </li>
         <li>Un caminante a 1.5 m/s tarda en recorrer 300 m. ¿Cuánto tiempo le toma?
-          <details><summary>Ver respuesta</summary>t = x/v = 300/1.5 = 200 s (≈3.3 min)</details>
+          <details><summary>Ver respuesta</summary>t = d/v = 300/1.5 = 200 s (≈3.3 min)</details>
         </li>
       </ol>
     </div>
@@ -928,9 +928,9 @@
 
     <div class="card" data-tag="Concepto">
       <h2>Problemas de encuentro</h2>
-      <p>Un clásico de examen: dos móviles parten de puntos distintos, uno hacia el otro (o uno persiguiendo al otro), y hay que encontrar dónde y cuándo se cruzan. Se plantea una ecuación de posición para cada uno y se igualan.</p>
-      <div class="formula-box">x₁(t) = x₂(t)</div>
-      <p class="var-list">Se resuelve la ecuación para <span>t</span>, y ese tiempo se reemplaza en cualquiera de las dos ecuaciones de posición para saber dónde se encontraron.</p>
+      <p>Un clásico de examen: dos móviles parten de puntos distintos, uno hacia el otro (o uno persiguiendo al otro), y hay que encontrar dónde y cuándo se cruzan. Se plantea una ecuación de distancia para cada uno y se igualan.</p>
+      <div class="formula-box">d₁(t) = d₂(t)</div>
+      <p class="var-list">Se resuelve la ecuación para <span>t</span>, y ese tiempo se reemplaza en cualquiera de las dos ecuaciones de distancia para saber dónde se encontraron.</p>
     </div>
 
     <div class="card" data-tag="Calculadora">
@@ -950,7 +950,7 @@
         <p><strong>Dos ciclistas están a 300 m de distancia y se mueven uno hacia el otro: A a 4 m/s y B a 6 m/s. ¿Cuándo y dónde se cruzan?</strong></p>
         <p>Como van uno hacia el otro, sus velocidades se suman: 4 + 6 = 10 m/s de acercamiento.</p>
         <p>t = 300 / 10 = <strong>30 s</strong></p>
-        <p>Posición de A en ese momento: x = 4×30 = <strong>120 m</strong> desde su punto de partida.</p>
+        <p>Distancia de A en ese momento: d = 4×30 = <strong>120 m</strong> desde su punto de partida.</p>
       </div>
     </div>
 
@@ -964,7 +964,7 @@
           <details><summary>Ver respuesta</summary>La diferencia de velocidad achica los 50 m a razón de (7−5)=2 m/s → t = 50/2 = 25 s</details>
         </li>
         <li>Dos trenes de 600 m de distancia se acercan a 15 m/s y 25 m/s. ¿A qué distancia del punto de partida del primero se cruzan?
-          <details><summary>Ver respuesta</summary>t = 600/(15+25) = 15 s → x = 15×15 = 225 m</details>
+          <details><summary>Ver respuesta</summary>t = 600/(15+25) = 15 s → d = 15×15 = 225 m</details>
         </li>
       </ol>
     </div>
@@ -1020,7 +1020,7 @@
     document.querySelector('.navbar-links').classList.toggle('open');
   }
 
-  // ---- Manipulable: gráfico posición-tiempo arrastrable (MRU) ----
+  // ---- Manipulable: gráfico distancia-tiempo arrastrable (MRU) ----
   (function(){
     const canvas = document.getElementById('mru-graf-canvas');
     if(!canvas) return;
@@ -1061,7 +1061,7 @@
       ctx.beginPath(); ctx.moveTo(padL,padT); ctx.lineTo(padL,padT+plotH); ctx.stroke();
       ctx.font = '12px JetBrains Mono'; ctx.fillStyle = '#1C2733';
       ctx.fillText('t (s)', padL+plotW-24, padT+plotH+16);
-      ctx.fillText('x (m)', padL-40, padT+10);
+      ctx.fillText('d (m)', padL-40, padT+10);
 
       // recta MRU: desde el origen hasta el punto arrastrable
       const v = punto.x / punto.t;
@@ -1143,7 +1143,7 @@
     const t = parseFloat(document.getElementById('b-t').value)||0;
     const x = v*t;
     const out = document.getElementById('b-readout');
-    out.innerText = `x = ${v}×${t} = ${x.toFixed(2)} m`;
+    out.innerText = `d = ${v}×${t} = ${x.toFixed(2)} m`;
     out.classList.add('show');
   }
 
@@ -1243,7 +1243,7 @@
 
     document.getElementById('sim-t-basico').innerText = `t = ${s.t.toFixed(1)} s`;
     document.getElementById('sim-v-basico').innerText = `v = ${s.v.toFixed(1)} m/s`;
-    document.getElementById('sim-x-basico').innerText = `x = ${x.toFixed(1)} m`;
+    document.getElementById('sim-x-basico').innerText = `d = ${x.toFixed(1)} m`;
 
     if(s.t < s.tMax){
       requestAnimationFrame((n)=>simFrame(level,n));
