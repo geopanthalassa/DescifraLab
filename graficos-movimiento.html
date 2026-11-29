@@ -7,14 +7,14 @@
 <link rel="canonical" href="https://www.descifralab.com/graficos-movimiento.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DescifraLab">
-<meta property="og:title" content="Gráficos del movimiento (x-t, v-t, a-t)">
+<meta property="og:title" content="Gráficos del movimiento (d-t, v-t, a-t)">
 <meta property="og:description" content="Cómo leer los gráficos de posición, velocidad y aceleración: pendiente, área bajo la curva y distancia recorrida, con calculadoras y ejercicios resueltos.">
 <meta property="og:url" content="https://www.descifralab.com/graficos-movimiento.html">
 <meta property="og:image" content="https://www.descifralab.com/og-descifralab.jpg">
 <meta property="og:image:alt" content="DescifraLab — Física, Matemática y Química explicadas claro">
 <meta property="og:locale" content="es_AR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gráficos del movimiento (x-t, v-t, a-t)">
+<meta name="twitter:title" content="Gráficos del movimiento (d-t, v-t, a-t)">
 <meta name="twitter:description" content="Cómo leer los gráficos de posición, velocidad y aceleración: pendiente, área bajo la curva y distancia recorrida, con calculadoras y ejercicios resueltos.">
 <meta name="twitter:image" content="https://www.descifralab.com/og-descifralab.jpg">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YP8YVN6V0Z"></script>
@@ -30,7 +30,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=9">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=7">
 <link rel="icon" type="image/png" sizes="192x192" href="android-chrome-192x192.png?v=7">
-<title>Gráficos del movimiento (x-t, v-t, a-t) — DescifraLab</title>
+<title>Gráficos del movimiento (d-t, v-t, a-t) — DescifraLab</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -436,7 +436,7 @@
   .exp-baja{background:#E3EFFA;border:1.5px solid #3D7FC4;}
   @media(max-width:600px){.exp-dos{grid-template-columns:1fr;}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Gráficos del movimiento (x-t, v-t, a-t)", "description": "Cómo leer los gráficos de posición, velocidad y aceleración: pendiente, área bajo la curva y distancia recorrida, con calculadoras y ejercicios resueltos.", "url": "https://www.descifralab.com/graficos-movimiento.html", "inLanguage": "es", "educationalLevel": "Educación secundaria", "learningResourceType": "Explicación con ejercicios resueltos", "isAccessibleForFree": true, "provider": {"@type": "Organization", "name": "DescifraLab", "url": "https://www.descifralab.com/", "logo": "https://www.descifralab.com/android-chrome-512x512.png"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Gráficos del movimiento (d-t, v-t, a-t)", "description": "Cómo leer los gráficos de posición, velocidad y aceleración: pendiente, área bajo la curva y distancia recorrida, con calculadoras y ejercicios resueltos.", "url": "https://www.descifralab.com/graficos-movimiento.html", "inLanguage": "es", "educationalLevel": "Educación secundaria", "learningResourceType": "Explicación con ejercicios resueltos", "isAccessibleForFree": true, "provider": {"@type": "Organization", "name": "DescifraLab", "url": "https://www.descifralab.com/", "logo": "https://www.descifralab.com/android-chrome-512x512.png"}}</script>
 <link rel="stylesheet" href="claridad.css">
 </head>
 <body>
@@ -646,7 +646,7 @@
     </div>
 
     <div class="card" data-tag="Concepto">
-      <h2>Gráfico posición-tiempo (x-t)</h2>
+      <h2>Gráfico distancia-tiempo (d-t)</h2>
       <p>Muestra dónde está el cuerpo en cada instante. En un MRU es una <strong>recta</strong>, y su <strong>pendiente es la velocidad</strong>.</p>
       <svg viewBox="0 0 320 190" style="width:100%;max-width:420px;display:block;margin:6px auto;" role="img" aria-label="Gráfico posición tiempo: recta que sube">
         <line x1="40" y1="160" x2="300" y2="160" stroke="#1C2733" stroke-width="2"/><line x1="40" y1="160" x2="40" y2="15" stroke="#1C2733" stroke-width="2"/>
@@ -688,7 +688,7 @@
       <div style="overflow-x:auto;">
       <table class="exp-tabla">
         <tr><th>Gráfico</th><th>Pendiente</th><th>Área</th></tr>
-        <tr><th>x-t</th><td>velocidad</td><td>—</td></tr>
+        <tr><th>d-t</th><td>velocidad</td><td>—</td></tr>
         <tr><th>v-t</th><td>aceleración</td><td>distancia</td></tr>
         <tr><th>a-t</th><td>—</td><td>cambio de velocidad</td></tr>
       </table>
@@ -709,7 +709,7 @@
       <h2>Posición en un MRU</h2>
       <p>Completa los datos y mira la tabla de posiciones.</p>
       <div class="calc-grid">
-        <div class="field"><label>Posición inicial x₀ (m)</label><input type="number" id="b-x0" value="0" step="any"></div>
+        <div class="field"><label>Distancia inicial d₀ (m)</label><input type="number" id="b-x0" value="0" step="any"></div>
         <div class="field"><label>Velocidad v (m/s)</label><input type="number" id="b-v" value="5" step="any"></div>
         <div class="field"><label>Tiempo total (s)</label><input type="number" id="b-t" value="6" step="any"></div>
       </div>
@@ -720,11 +720,11 @@
     <div class="card exercises" data-tag="Ejercicios">
       <h2>Ejercicios con respuesta</h2>
       <ol>
-        <li>En un gráfico x-t, la recta va de (0 s, 0 m) a (4 s, 20 m). ¿Cuál es la velocidad?
+        <li>En un gráfico d-t, la recta va de (0 s, 0 m) a (4 s, 20 m). ¿Cuál es la velocidad?
           <details><summary>Ver respuesta</summary>v = Δx / Δt = 20 / 4 = 5 m/s.</details></li>
         <li>En un gráfico v-t, la velocidad es 10 m/s durante 6 s. ¿Qué distancia recorre?
           <details><summary>Ver respuesta</summary>Área del rectángulo: 6 · 10 = 60 m.</details></li>
-        <li>¿Qué indica una recta horizontal en un gráfico x-t?
+        <li>¿Qué indica una recta horizontal en un gráfico d-t?
           <details><summary>Ver respuesta</summary>Que el cuerpo está en reposo: su posición no cambia.</details></li>
         <li>¿Qué indica la pendiente en un gráfico v-t?
           <details><summary>Ver respuesta</summary>La aceleración.</details></li>
@@ -738,10 +738,10 @@
     <div class="card" data-tag="Concepto">
       <h2>El MRUV en los tres gráficos</h2>
       <p>Con aceleración constante a:</p>
-      <div class="formula-box">v = v₀ + a · t</div>
-      <div class="formula-box">x = x₀ + v₀ · t + ½ · a · t²</div>
+      <div class="formula-box">v<sub>f</sub> = v<sub>i</sub> + a · t</div>
+      <div class="formula-box">d = d₀ + v<sub>i</sub> · t + ½ · a · t²</div>
       <div class="exp-dos">
-        <div class="exp-caja exp-baja"><strong>x-t</strong><br>Es una <em>parábola</em>. La pendiente de la tangente en cada punto es la velocidad en ese instante.</div>
+        <div class="exp-caja exp-baja"><strong>d-t</strong><br>Es una <em>parábola</em>. La pendiente de la tangente en cada punto es la velocidad en ese instante.</div>
         <div class="exp-caja exp-sube"><strong>v-t</strong><br>Es una <em>recta inclinada</em>. Su pendiente es a y el área bajo ella es el desplazamiento.</div>
       </div>
       <p class="var-list">En a-t es una recta horizontal: la aceleración no cambia.</p>
@@ -752,7 +752,7 @@
       <p>Cuando la velocidad cambia, el área ya no es un rectángulo. Se divide en figuras simples:</p>
       <div class="formula-box">Rectángulo: base · altura</div>
       <div class="formula-box">Triángulo: base · altura / 2</div>
-      <div class="formula-box">Trapecio: (v₀ + v) / 2 · t</div>
+      <div class="formula-box">Trapecio: (v<sub>i</sub> + v<sub>f</sub>) / 2 · t</div>
       <p class="var-list">Si el gráfico queda <strong>debajo</strong> del eje del tiempo (velocidad negativa), el área cuenta como negativa: el cuerpo se mueve en sentido contrario. La suma con signo es el <strong>desplazamiento</strong>; la suma de todas las áreas en valor absoluto es la <strong>distancia recorrida</strong>.</p>
     </div>
 
@@ -771,7 +771,7 @@
       <h2>MRUV: gráfico v-t y área</h2>
       <p>Elige la velocidad inicial, la aceleración y el tiempo. Se dibuja el gráfico v-t con el área sombreada.</p>
       <div class="calc-grid">
-        <div class="field"><label>Velocidad inicial v₀ (m/s)</label><input type="number" id="a-v0" value="0" step="any"></div>
+        <div class="field"><label>Velocidad inicial v<sub>i</sub> (m/s)</label><input type="number" id="a-v0" value="0" step="any"></div>
         <div class="field"><label>Aceleración a (m/s²)</label><input type="number" id="a-a" value="2" step="any"></div>
         <div class="field"><label>Tiempo t (s)</label><input type="number" id="a-t" value="10" step="any"></div>
       </div>
@@ -789,7 +789,7 @@
           <details><summary>Ver respuesta</summary>Δv = área = 3 · 5 = 15 m/s.</details></li>
         <li>Un cuerpo va a +10 m/s durante 4 s y a −10 m/s durante 4 s. ¿Cuál es su desplazamiento y cuál la distancia recorrida?
           <details><summary>Ver respuesta</summary>Desplazamiento = 40 − 40 = 0 m (vuelve al inicio). Distancia recorrida = 40 + 40 = 80 m.</details></li>
-        <li>En un gráfico x-t con forma de parábola que se abre hacia arriba, ¿qué pasa con la velocidad?
+        <li>En un gráfico d-t con forma de parábola que se abre hacia arriba, ¿qué pasa con la velocidad?
           <details><summary>Ver respuesta</summary>Aumenta: la pendiente de la curva es cada vez mayor, es decir, hay aceleración positiva.</details></li>
       </ol>
     </div>
@@ -871,7 +871,7 @@
       let t='t (s)    x (m)\n';
       const n=6;
       for(let i=0;i<=n;i++){ const ti=T*i/n; t+=fmt(ti).padEnd(9)+fmt(x0+v*ti)+'\n'; }
-      t+='\nDistancia recorrida: '+fmt(Math.abs(v)*T)+' m\nLa pendiente del gráfico x-t es '+fmt(v)+' m/s.';
+      t+='\nDistancia recorrida: '+fmt(Math.abs(v)*T)+' m\nLa pendiente del gráfico d-t es '+fmt(v)+' m/s.';
       out.innerText=t;
     }
     out.classList.add('show');
@@ -898,7 +898,7 @@
     tx(W-R,y0-6,'t (s)','end'); tx(L+4,Tp+10,'v (m/s)','start');
     tx(sx(T),Math.min(H-8,y0+16),fmt(T),'middle');
     tx(L-4,sy(v0)+4,fmt(v0),'end'); if(vf!==v0) tx(L-4,sy(vf)+4,fmt(vf),'end');
-    out.innerText='Velocidad final: v = '+fmt(v0)+' + ('+fmt(a)+') · '+fmt(T)+' = '+fmt(vf)+' m/s\nDesplazamiento (área bajo v-t): '+fmt(disp)+' m'+(vf*v0<0?'\nLa velocidad cambia de signo: el cuerpo se frena, da la vuelta y vuelve. La distancia recorrida es mayor que el desplazamiento.':'');
+    out.innerText='Velocidad final: vf = '+fmt(v0)+' + ('+fmt(a)+') · '+fmt(T)+' = '+fmt(vf)+' m/s\nDesplazamiento (área bajo v-t): '+fmt(disp)+' m'+(vf*v0<0?'\nLa velocidad cambia de signo: el cuerpo se frena, da la vuelta y vuelve. La distancia recorrida es mayor que el desplazamiento.':'');
     out.classList.add('show');
   }
 </script>

@@ -833,7 +833,7 @@
     'mru': [
       {tipo:'vf', enunciado:'En el MRU, la velocidad es constante.', correcta:true, explicacion:'Correcto — en el MRU no hay aceleración, así que la velocidad no cambia.'},
       {tipo:'vf', enunciado:'En el MRUV, la aceleración cambia constantemente durante el movimiento.', correcta:false, explicacion:'Falso — en el MRUV la aceleración es constante; lo que cambia constantemente es la velocidad.'},
-      {tipo:'opcion', enunciado:'¿Qué gráfico posición-tiempo corresponde al MRU?', opciones:['Una recta','Una parábola','Una curva exponencial','Un círculo'], correcta:0, explicacion:'En el MRU, x=x₀+vt es una función lineal, así que el gráfico x-t es una recta.'},
+      {tipo:'opcion', enunciado:'¿Qué gráfico distancia-tiempo corresponde al MRU?', opciones:['Una recta','Una parábola','Una curva exponencial','Un círculo'], correcta:0, explicacion:'En el MRU, d=d₀+vt es una función lineal, así que el gráfico d-t es una recta.'},
       {tipo:'opcion', enunciado:'Si un objeto frena mientras avanza, su aceleración es:', opciones:['Positiva y en la misma dirección que v','Opuesta a la dirección de v','Cero','Infinita'], correcta:1, explicacion:'Frenar significa que la aceleración actúa en sentido contrario a la velocidad, reduciéndola.'},
       {tipo:'vf', enunciado:'En el MRU, la aceleración es siempre cero.', correcta:true, explicacion:'Correcto — si no hay aceleración, la velocidad se mantiene constante, que es justamente el MRU.'},
       {tipo:'vf', enunciado:'En el MRUV, la velocidad cambia de manera constante en el tiempo.', correcta:true, explicacion:'Correcto — eso es lo que significa tener una aceleración constante.'},
@@ -1215,12 +1215,12 @@
     mru: () => {
       const v = rand(2,20), t = rand(2,20);
       return { enunciado: `Un objeto se mueve a ${v} m/s durante ${t} s. ¿Qué distancia recorre?`, respuesta: v*t, unidad: 'm',
-        formula: 'x = v · t', paso: `x = ${v} × ${t}` };
+        formula: 'd = v · t', paso: `d = ${v} × ${t}` };
     },
     mruv: () => {
       const v0 = rand(0,10), a = rand(1,8), t = rand(1,10);
       return { enunciado: `Un objeto parte a ${v0} m/s y acelera a ${a} m/s² durante ${t} s. ¿Qué velocidad final alcanza?`, respuesta: v0+a*t, unidad: 'm/s',
-        formula: 'v = v₀ + a·t', paso: `v = ${v0} + ${a}×${t}` };
+        formula: 'vf = vi + a·t', paso: `vf = ${v0} + ${a}×${t}` };
     },
     newton: () => {
       const F = rand(10,100), m = rand(1,20);
