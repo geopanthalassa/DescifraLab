@@ -492,6 +492,11 @@
     border-radius:4px;
     margin-bottom:10px;
   }
+  .tabla-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0;}
+  .tabla-trig{border-collapse:collapse;font-size:13px;white-space:nowrap;}
+  .tabla-trig th,.tabla-trig td{border:1px solid var(--line);padding:5px 9px;text-align:center;}
+  .tabla-trig th{background:#F3F0E6;position:sticky;left:0;}
+  .tabla-trig td.h{background:#FBF4DF;font-weight:700;}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Trigonometría — Seno, Coseno, Tangente y Circunferencia Trigonométrica", "description": "Seno, coseno y tangente en el triángulo rectángulo, y la circunferencia trigonométrica que los extiende a cualquier ángulo.", "url": "https://www.descifralab.com/trigonometria.html", "inLanguage": "es", "educationalLevel": "Educación secundaria", "learningResourceType": "Explicación con ejercicios resueltos", "isAccessibleForFree": true, "provider": {"@type": "Organization", "name": "DescifraLab", "url": "https://www.descifralab.com/", "logo": "https://www.descifralab.com/android-chrome-512x512.png"}}</script>
 <link rel="stylesheet" href="claridad.css">
@@ -625,6 +630,7 @@
         <a href="modelo-atomico.html" class="nav-panel-link">Modelo Atómico</a>
         <a href="configuracion-electronica.html" class="nav-panel-link">Config. Electrónica</a>
         <a href="enlaces-quimicos.html" class="nav-panel-link">Enlaces Químicos</a>
+        <a href="sustancias-y-cristales.html" class="nav-panel-link">Sustancias y cristales</a>
         <a href="valencia-oxidacion-ionica.html" class="nav-panel-link">Valencia, oxidación y unión iónica</a>
         <a href="mapa-curricular.html" class="nav-panel-link">Mapa curricular</a>
         <a href="nuevos-materiales.html" class="nav-panel-link">Nuevos materiales</a>
@@ -686,7 +692,7 @@
 <header class="top">
   <div class="eyebrow">Matemática · Álgebra</div>
   <h1>Trigonometría</h1>
-  <p class="subtitle">Seno, coseno y tangente en el triángulo rectángulo, y la circunferencia trigonométrica que los extiende a cualquier ángulo.</p>
+  <p class="subtitle">Seno, coseno y tangente en el triángulo rectángulo, la circunferencia trigonométrica y, en Avanzado, las seis razones, los ángulos relacionados, las identidades y las fórmulas de suma, doble y mitad.</p>
   <nav class="level-nav">
     <button class="level-btn active" data-target="basico">Básico</button>
     <button class="level-btn" data-target="avanzado">Avanzado</button>
@@ -871,6 +877,108 @@
         </li>
         <li>¿Por qué la tangente de 90° "no existe"?
           <details><summary>Ver respuesta</summary>Porque tan(θ)=sen(θ)/cos(θ), y cos(90°)=0 — dividir por cero no está definido.</details>
+        </li>
+      </ol>
+    </div>
+
+
+    <div class="card" data-tag="Más razones">
+      <h2>Cosecante, secante y cotangente</h2>
+      <p>Además de seno, coseno y tangente hay tres razones más. Son los inversos de las primeras: se obtienen dando vuelta la fracción.</p>
+      <div class="formula-box">cosec α = 1 / sen α = hipotenusa / cateto opuesto</div>
+      <div class="formula-box">sec α = 1 / cos α = hipotenusa / cateto contiguo</div>
+      <div class="formula-box">cotg α = 1 / tg α = cateto contiguo / cateto opuesto = cos α / sen α</div>
+      <p>Cuando el seno vale 0 no existe la cosecante, y cuando el coseno vale 0 no existe la secante. En las tablas se escribe ND (no definido).</p>
+    </div>
+
+    <div class="card" data-tag="Ángulos relacionados">
+      <h2>Complementarios, suplementarios y negativos</h2>
+      <p>Cada ángulo tiene parientes cuyas razones se conocen sin calculadora.</p>
+      <div class="formula-box">Complementario (β = 90° − α): sen β = cos α · cos β = sen α · tg β = cotg α</div>
+      <div class="formula-box">Suplementario (β = 180° − α): sen β = sen α · cos β = −cos α · tg β = −tg α</div>
+      <div class="formula-box">Negativo (β = −α): sen(−α) = −sen α · cos(−α) = cos α · tg(−α) = −tg α</div>
+      <div class="formula-box">Giro de 90° (β = α + 90°): sen β = cos α · cos β = −sen α</div>
+      <p>Ejemplo: sen 150° = sen(180° − 30°) = sen 30° = 1/2.</p>
+    </div>
+
+    <div class="card" data-tag="Identidades">
+      <h2>Relaciones fundamentales</h2>
+      <p>Valen para cualquier ángulo. Salen del teorema de Pitágoras en la circunferencia de radio 1.</p>
+      <div class="formula-box">sen² α + cos² α = 1</div>
+      <div class="formula-box">1 + tg² α = sec² α</div>
+      <div class="formula-box">1 + cotg² α = cosec² α</div>
+      <div class="formula-box">tg α = sen α / cos α</div>
+      <p>Aquí sen² α significa sen α · sen α.</p>
+    </div>
+
+    <div class="card" data-tag="Medidas">
+      <h2>Grados y radianes</h2>
+      <p>Una vuelta completa mide 360° y también 2π radianes. Un radián es el ángulo cuyo arco mide lo mismo que el radio, y equivale a unos 57,3°.</p>
+      <div class="formula-box">360° = 2π rad · 180° = π rad</div>
+      <div class="formula-box">radianes = grados · π / 180 · grados = radianes · 180 / π</div>
+      <p>Ejemplo: 60° · π / 180 = π/3 rad.</p>
+    </div>
+
+    <div class="card" data-tag="Deducción">
+      <h2>De dónde salen 30°, 45° y 60°</h2>
+      <p>No hace falta memorizar a ciegas: se deducen con Pitágoras.</p>
+      <p><strong>Triángulo equilátero de lado L.</strong> Si lo partes por la mitad queda un triángulo con lados L, L/2 y altura h. Por Pitágoras: h² = L² − (L/2)² = 3L²/4, así que h = (√3/2) · L. Entonces sen 30° = (L/2)/L = 1/2, cos 30° = h/L = √3/2, sen 60° = √3/2 y cos 60° = 1/2.</p>
+      <p><strong>Cuadrado de lado L.</strong> Su diagonal d cumple d² = L² + L² = 2L², así que d = √2 · L. Entonces sen 45° = L/d = 1/√2 = √2/2, cos 45° = √2/2 y tg 45° = 1.</p>
+    </div>
+
+    <div class="card" data-tag="Tabla completa">
+      <h2>Las seis razones en los ángulos notables</h2>
+      <div class="tabla-scroll"><table class="tabla-trig"><tr><th>Grados</th><td class="h">0°</td><td class="h">30°</td><td class="h">45°</td><td class="h">60°</td><td class="h">90°</td><td class="h">120°</td><td class="h">135°</td><td class="h">150°</td><td class="h">180°</td><td class="h">210°</td><td class="h">225°</td><td class="h">240°</td><td class="h">270°</td><td class="h">300°</td><td class="h">315°</td><td class="h">330°</td><td class="h">360°</td></tr><tr><th>Radianes</th><td class="h">0</td><td class="h">π/6</td><td class="h">π/4</td><td class="h">π/3</td><td class="h">π/2</td><td class="h">2π/3</td><td class="h">3π/4</td><td class="h">5π/6</td><td class="h">π</td><td class="h">7π/6</td><td class="h">5π/4</td><td class="h">4π/3</td><td class="h">3π/2</td><td class="h">5π/3</td><td class="h">7π/4</td><td class="h">11π/6</td><td class="h">2π</td></tr><tr><th>sen</th><td>0</td><td>1/2</td><td>√2/2</td><td>√3/2</td><td>1</td><td>√3/2</td><td>√2/2</td><td>1/2</td><td>0</td><td>−1/2</td><td>−√2/2</td><td>−√3/2</td><td>−1</td><td>−√3/2</td><td>−√2/2</td><td>−1/2</td><td>0</td></tr><tr><th>cos</th><td>1</td><td>√3/2</td><td>√2/2</td><td>1/2</td><td>0</td><td>−1/2</td><td>−√2/2</td><td>−√3/2</td><td>−1</td><td>−√3/2</td><td>−√2/2</td><td>−1/2</td><td>0</td><td>1/2</td><td>√2/2</td><td>√3/2</td><td>1</td></tr><tr><th>tg</th><td>0</td><td>√3/3</td><td>1</td><td>√3</td><td>ND</td><td>−√3</td><td>−1</td><td>−√3/3</td><td>0</td><td>√3/3</td><td>1</td><td>√3</td><td>ND</td><td>−√3</td><td>−1</td><td>−√3/3</td><td>0</td></tr><tr><th>cosec</th><td>ND</td><td>2</td><td>√2</td><td>2√3/3</td><td>1</td><td>2√3/3</td><td>√2</td><td>2</td><td>ND</td><td>−2</td><td>−√2</td><td>−2√3/3</td><td>−1</td><td>−2√3/3</td><td>−√2</td><td>−2</td><td>ND</td></tr><tr><th>sec</th><td>1</td><td>2√3/3</td><td>√2</td><td>2</td><td>ND</td><td>−2</td><td>−√2</td><td>−2√3/3</td><td>−1</td><td>−2√3/3</td><td>−√2</td><td>−2</td><td>ND</td><td>2</td><td>√2</td><td>2√3/3</td><td>1</td></tr><tr><th>cotg</th><td>ND</td><td>√3</td><td>1</td><td>√3/3</td><td>0</td><td>−√3/3</td><td>−1</td><td>−√3</td><td>ND</td><td>√3</td><td>1</td><td>√3/3</td><td>0</td><td>−√3/3</td><td>−1</td><td>−√3</td><td>ND</td></tr></table></div>
+      <p>Desliza la tabla hacia los lados para verla completa. ND significa que la razón no está definida.</p>
+    </div>
+
+    <div class="card" data-tag="Fórmulas">
+      <h2>Suma, diferencia, ángulo doble y ángulo mitad</h2>
+      <p>Sirven para calcular razones de ángulos que no son notables, por ejemplo sen 75° = sen(45° + 30°).</p>
+      <div class="formula-box">sen(α + β) = sen α cos β + cos α sen β</div>
+      <div class="formula-box">cos(α + β) = cos α cos β − sen α sen β</div>
+      <div class="formula-box">tg(α + β) = (tg α + tg β) / (1 − tg α tg β)</div>
+      <div class="formula-box">sen(α − β) = sen α cos β − cos α sen β</div>
+      <div class="formula-box">cos(α − β) = cos α cos β + sen α sen β</div>
+      <div class="formula-box">tg(α − β) = (tg α − tg β) / (1 + tg α tg β)</div>
+      <div class="formula-box">sen 2α = 2 sen α cos α</div>
+      <div class="formula-box">cos 2α = cos² α − sen² α</div>
+      <div class="formula-box">tg 2α = 2 tg α / (1 − tg² α)</div>
+      <div class="formula-box">sen(α/2) = ± √[(1 − cos α) / 2]</div>
+      <div class="formula-box">cos(α/2) = ± √[(1 + cos α) / 2]</div>
+      <div class="formula-box">tg(α/2) = ± √[(1 − cos α) / (1 + cos α)]</div>
+      <p>En las fórmulas del ángulo mitad el signo ± se elige según el cuadrante de α/2.</p>
+    </div>
+
+    <div class="card" data-tag="Fórmulas">
+      <h2>Transformar sumas en productos y productos en sumas</h2>
+      <div class="formula-box">sen α + sen β = 2 sen[(α + β)/2] cos[(α − β)/2]</div>
+      <div class="formula-box">sen α − sen β = 2 cos[(α + β)/2] sen[(α − β)/2]</div>
+      <div class="formula-box">cos α + cos β = 2 cos[(α + β)/2] cos[(α − β)/2]</div>
+      <div class="formula-box">cos α − cos β = −2 sen[(α + β)/2] sen[(α − β)/2]</div>
+      <div class="formula-box">sen α · cos β = ½ sen(α + β) + ½ sen(α − β)</div>
+      <div class="formula-box">sen α · sen β = ½ cos(α − β) − ½ cos(α + β)</div>
+      <div class="formula-box">cos α · cos β = ½ cos(α + β) + ½ cos(α − β)</div>
+      <p>Y para cálculo: la derivada de sen x es cos x, la de cos x es −sen x y la de tg x es 1/cos² x.</p>
+    </div>
+
+    <div class="card exercises" data-tag="Ejercicios">
+      <h2>Ejercicios con respuesta</h2>
+      <ol>
+        <li>Si sen α = 3/5 y α es agudo, ¿cuánto vale cos α?
+          <details><summary>Ver respuesta</summary>cos² α = 1 − 9/25 = 16/25, así que cos α = 4/5.</details>
+        </li>
+        <li>Calcula sen 75° usando 75° = 45° + 30°.
+          <details><summary>Ver respuesta</summary>sen 75° = sen 45° cos 30° + cos 45° sen 30° = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4 ≈ 0,966.</details>
+        </li>
+        <li>Pasa 225° a radianes.
+          <details><summary>Ver respuesta</summary>225 · π / 180 = 5π/4 rad.</details>
+        </li>
+        <li>Si cos α = 1/2, ¿cuánto vale cos 2α?
+          <details><summary>Ver respuesta</summary>cos 2α = cos² α − sen² α = 1/4 − 3/4 = −1/2.</details>
+        </li>
+        <li>Calcula cos 120° usando ángulos suplementarios.
+          <details><summary>Ver respuesta</summary>cos 120° = cos(180° − 60°) = −cos 60° = −1/2.</details>
         </li>
       </ol>
     </div>
