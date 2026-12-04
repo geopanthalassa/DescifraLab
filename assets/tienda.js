@@ -36,7 +36,8 @@ function pick(r){input.value=r.dataset.title;q=input.value;closeSug();ap();input
 setTimeout(function(){var sb=document.querySelector('.pv-search');(sb||r).scrollIntoView({behavior:'smooth',block:'start'});flash(r)},60)}
 function flash(r){r.classList.remove('pv-flash');void r.offsetWidth;r.classList.add('pv-flash')}
 if(input){
-input.addEventListener('input',function(){q=input.value;ap();suggest()});
+
+['input','keyup','change','compositionend','paste'].forEach(function(ev){input.addEventListener(ev,function(){setTimeout(function(){q=input.value;ap();suggest()},0)})});
 input.addEventListener('focus',function(){if(toks().length)suggest()});
 input.addEventListener('keydown',function(e){
 if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!cur.length)return;e.preventDefault();act=(act+(e.key==='ArrowDown'?1:-1)+cur.length)%cur.length;cur.forEach(function(c,i){c.b.classList.toggle('act',i===act)})}
