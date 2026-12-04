@@ -125,3 +125,5 @@ body.pv-pad{padding-bottom:110px}
 #pverr{color:#b3261e;font-size:13.5px;margin:8px 0 0;text-align:center}
 #pverr:empty{display:none}
 .pv-note{background:#FFF6DD;border:1.5px solid var(--amber,#D9A441);border-radius:14px;padding:12px 14px;margin:0 0 18px;font-size:14.5px}
+/* sin la linea que corta el encabezado del contenido */
+header.top{border-bottom:0!important;padding-bottom:8px!important}
