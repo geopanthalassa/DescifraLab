@@ -15,7 +15,7 @@ if(sw&&API){sw.hidden=false;[].forEach.call(sw.querySelectorAll('button'),functi
 var sel={c:[],r:[],d:[]},KEY='dl_pedido';
 try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.c&&s.r){sel.c=s.c;sel.r=s.r;sel.d=s.d||[]}}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(sel))}catch(e){}}
-var rows={};[].forEach.call(document.querySelectorAll('.pv-row'),function(r){rows[r.dataset.id]=r});
+var rows={};[].forEach.call(document.querySelectorAll('[data-id]'),function(r){rows[r.dataset.id]=r});
 function has(k,id){return sel[k].indexOf(id)>-1}
 function rm(k,id){var j=sel[k].indexOf(id);if(j>-1)sel[k].splice(j,1)}
 function toggle(k,id){if(has(k,id)){rm(k,id);return}
@@ -28,7 +28,7 @@ function title(id){return rows[id]?rows[id].dataset.title:id}
 var LBL={c:['Agregar a mi pedido','Agregado · quitar'],d:['Agregar guía docente','Guía agregada · quitar'],r:['Solo el resumen','Resumen agregado · quitar']};
 function render(){
 Object.keys(rows).forEach(function(id){var r=rows[id];[].forEach.call(r.querySelectorAll('.pv-add'),function(b){var k=b.dataset.k,on=has(k,id);b.classList.toggle('on',on);
-b.disabled=(k==='r'&&(has('c',id)||has('d',id)));b.textContent=LBL[k][on?1:0]})});
+b.disabled=(k==='r'&&(has('c',id)||has('d',id)));b.textContent=on?(b.dataset.l1||LBL[k][1]):(b.dataset.l0||LBL[k][0])})});
 var t=totals(),bar=document.getElementById('pvbar'),n=t.n.c+t.n.r+t.n.d;
 if(sw)[].forEach.call(sw.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b.dataset.cur===mon)});
 if(!bar)return;bar.classList.toggle('show',n>0);
@@ -37,7 +37,7 @@ document.getElementById('pvtot').textContent=f(t.tot);
 document.getElementById('pvsub').textContent=parts.join(' + ')+(t.full>t.tot?' · ahorras '+f(t.full-t.tot):'');
 document.getElementById('pvnud').textContent=nudge(t.n[KIND])}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.pv-add');
-if(b){var r=b.closest('.pv-row');toggle(b.dataset.k,r.dataset.id);save();render();return}
+if(b){var r=b.closest('[data-id]');toggle(b.dataset.k,r.dataset.id);save();render();return}
 var a=e.target.closest&&e.target.closest('.pv-all');
 if(a){a.dataset.ids.split(',').forEach(function(id){if(!has(KIND,id)){sel[KIND].push(id);if(KIND!=='r')rm('r',id)}});save();render()}});
 var box=document.getElementById('pvbox');
