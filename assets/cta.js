@@ -43,11 +43,11 @@ function ln(h,c,x){var e=mk('a','dl-btn '+(c||''),x);e.href=h;return e}
 var row=mk('div','dl-cta-row');
 if(hit){inn.appendChild(mk('div','dl-cta-k','Para practicar este tema'));inn.appendChild(mk('h2','','Cuadernillo de '+ttl));
 inn.appendChild(mk('p','','Teoría, ejercicios resueltos paso a paso, clave de respuestas y el resumen de una hoja. Lo descargas al instante y no vence.'));
-row.appendChild(ln('cuadernillos.html#'+slug,'','Ver cuadernillo · '+f('c')));row.appendChild(ln('resumenes.html#'+slug,'dl-btn2','Solo el resumen · '+f('r')));
+row.appendChild(ln('cuadernillos.html#'+slug,'','Ver cuadernillo · '+f('c')));row.appendChild(ln('docentes.html#'+slug,'dl-btn2','Guía docente · '+f('d')));
 inn.appendChild(row);inn.appendChild(mk('small','','Paga con Mercado Pago. ¿Das clase? Mira la guía docente de este tema.'));var sm=inn.lastChild;sm.textContent='';sm.appendChild(document.createTextNode('Pago seguro con Mercado Pago. ¿Das clase? '));var g=mk('a','','Mira la guía docente');g.href='docentes.html#'+slug;g.style.color='#F2C879';sm.appendChild(g);sm.appendChild(document.createTextNode('.'))}
-else{inn.appendChild(mk('div','dl-cta-k','Material para llevar'));inn.appendChild(mk('h2','','Cuadernillos y resúmenes en PDF'));
-inn.appendChild(mk('p','','Matemática, Física y Química: teoría, ejercicios resueltos y resumen de una hoja. Pago seguro y descarga al instante.'));
-row.appendChild(ln('cuadernillos.html','','Cuadernillos desde '+f('c')));row.appendChild(ln('resumenes.html','dl-btn2','Resúmenes desde '+f('r')));inn.appendChild(row)}
+else{inn.appendChild(mk('div','dl-cta-k','Material para llevar'));inn.appendChild(mk('h2','','Cuadernillos en PDF'));
+inn.appendChild(mk('p','','Matemática, Física y Química: teoría, ejercicios resueltos y clave de respuestas. Pago seguro y descarga al instante.'));
+row.appendChild(ln('cuadernillos.html','','Cuadernillos desde '+f('c')));row.appendChild(ln('docentes.html','dl-btn2','Guías docentes desde '+f('d')));inn.appendChild(row)}
 sec.appendChild(inn);
 var after=document.querySelector('section[aria-label="Sugerir un tema"]')||document.querySelector('footer');
 if(after&&after.parentNode)after.parentNode.insertBefore(sec,after);
@@ -55,7 +55,7 @@ if(after&&after.parentNode)after.parentNode.insertBefore(sec,after);
 var hubs=/^(index|material|fisica|matematica|quimica)\.html$/.test(page);
 if(hit||hubs){var fl=mk('div','dl-float');fl.setAttribute('role','region');fl.setAttribute('aria-label','Comprar material');
 var iw=mk('div','in'),tx=mk('div','tx');
-tx.appendChild(mk('b','',hit?'Cuadernillo de '+ttl:'Cuadernillos y resúmenes'));tx.appendChild(mk('span','','Desde '+f('r')+' · PDF al instante'));
+tx.appendChild(mk('b','',hit?'Cuadernillo de '+ttl:'Cuadernillos en PDF'));tx.appendChild(mk('span','','Desde '+f('c')+' · PDF al instante'));
 var go=ln(hit?'cuadernillos.html#'+slug:'cuadernillos.html','',hit?'Comprar':'Ver');var x=mk('button','x','×');x.type='button';x.setAttribute('aria-label','Cerrar');
 iw.appendChild(tx);iw.appendChild(go);iw.appendChild(x);fl.appendChild(iw);document.body.appendChild(fl);
 var closed=false;try{closed=sessionStorage.getItem('dl_fl')==='1'}catch(e){}
