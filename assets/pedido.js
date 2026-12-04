@@ -1,7 +1,7 @@
 (function(){
 var P=window.PRECIOS;if(!P)return;
 var API=window.API_PAGOS||'',mon='ARS',KIND=(document.getElementById('pvkind')||{dataset:{k:'c'}}).dataset.k||'c';
-try{if(API&&localStorage.getItem('dl_mon')==='USD')mon='USD'}catch(e){}
+try{if(API&&window.USD_OK&&localStorage.getItem('dl_mon')==='USD')mon='USD'}catch(e){}
 function M(){return P.monedas[mon]}
 function base(k){var m=M();return k==='c'?m.cuadernillo:k==='r'?m.resumen:(m.docente||m.cuadernillo)}
 function unit(b,n){var d=0;for(var i=0;i<P.tramos.length;i++){if(n>=P.tramos[i].desde){d=P.tramos[i].descuento;break}}
@@ -28,7 +28,7 @@ P.tramos.forEach(function(t){var e=$('d'+t.desde);if(e)e.textContent=t.descuento
 [].forEach.call(document.querySelectorAll('.pv-price'),function(e){e.textContent=f(base(e.dataset.pk))});
 var n=sel[KIND].length,on=n>=12?'tr12':n>=6?'tr6':n>=1?'tr1':'';['tr1','tr6','tr12'].forEach(function(id){var e=$(id);if(e)e.classList.toggle('on',id===on)})}
 var sw=$('pvmon');
-if(sw&&API){sw.hidden=false;[].forEach.call(sw.querySelectorAll('button'),function(b){b.addEventListener('click',function(){mon=b.dataset.cur;try{localStorage.setItem('dl_mon',mon)}catch(e){}render();if(box.classList.contains('show'))openSheet()})})}
+if(sw&&API&&window.USD_OK){sw.hidden=false;[].forEach.call(sw.querySelectorAll('button'),function(b){b.addEventListener('click',function(){mon=b.dataset.cur;try{localStorage.setItem('dl_mon',mon)}catch(e){}render();if(box.classList.contains('show'))openSheet()})})}
 var LBL={c:['Agregar al pedido','En tu pedido · quitar'],d:['Agregar al pedido','En tu pedido · quitar'],r:['Solo el resumen','Resumen en tu pedido · quitar']};
 function setL(b,t){var l=b.querySelector('.l');if(l)l.textContent=t;else b.textContent=t}
 function render(){
