@@ -49,6 +49,7 @@ if(sel.r.length){body+='Solo resumen:\n'+sel.r.map(function(i){return '- '+title
 body+='Total: '+f(t.tot);
 document.getElementById('pvmail').href='mailto:nuku.mkt@gmail.com?subject='+encodeURIComponent('Pedido DescifraLab')+'&body='+encodeURIComponent(body);
 var pay=document.getElementById('pvpay');if(pay){pay.hidden=!API;pay.textContent=mon==='ARS'?'Pagar con Mercado Pago':'Pagar con PayPal';pay.disabled=false}
+var ml=document.getElementById('pvmail');if(ml)ml.hidden=!!API;
 var pe=document.getElementById('pverr');if(pe)pe.textContent='';
 box.classList.add('show')}
 var pay=document.getElementById('pvpay');
