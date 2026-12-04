@@ -7,7 +7,8 @@ function unit(base,n){var d=0;for(var i=0;i<P.tramos.length;i++){if(n>=P.tramos[
 return Math.round(base*(1-d/100)/M().redondeo)*M().redondeo}
 function f(n){var m=M(),x=m.decimales?n.toFixed(2).replace('.',','):String(Math.round(n));return m.simbolo+x.replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
 function tiers(){var b=M().cuadernillo,tt=[f(b),f(unit(b,6)),f(unit(b,12))];['t1','t6','t12'].forEach(function(id,i){var e=document.getElementById(id);if(e)e.textContent=tt[i]})}
-tiers();
+function desc(){P.tramos.forEach(function(t){var e=document.getElementById('d'+t.desde);if(e)e.textContent=t.descuento+'% menos'})}
+desc();tiers();
 var sw=document.getElementById('pvmon');
 if(sw&&API){sw.hidden=false;[].forEach.call(sw.querySelectorAll('button'),function(b){b.addEventListener('click',function(){mon=b.dataset.cur;try{localStorage.setItem('dl_mon',mon)}catch(e){}tiers();render()})})}
 var sel={c:[],r:[]},KEY='dl_pedido';
