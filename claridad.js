@@ -61,6 +61,7 @@
   function mapas(){
     document.querySelectorAll('.mapa-organico').forEach(function(map){
       if(map.nextElementSibling&&map.nextElementSibling.classList.contains('mapa-m'))return;
+      var sec=map.parentNode;if(sec&&sec.querySelector('.cm'))return;
       var core=map.querySelector('.mo-core'),br=[].slice.call(map.querySelectorAll('.mo-branch')),tp=[].slice.call(map.querySelectorAll('.mo-topic'));
       if(!br.length)return;
       var wrap=document.createElement('div');wrap.className='mapa-m';
