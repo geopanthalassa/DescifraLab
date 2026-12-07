@@ -73,7 +73,7 @@ function sec(h,a){if(a.length)body+=h+':\n'+a.map(function(i){return '- '+title(
 sec('Cuadernillos (con resumen)',sel.c);sec('Guías docentes (con resumen)',sel.d);sec('Solo resumen',sel.r);body+='Total: '+f(t.tot);
 var ml=$('pvmail');if(ml){ml.href='mailto:nuku.mkt@gmail.com?subject='+encodeURIComponent('Pedido DescifraLab')+'&body='+encodeURIComponent(body);ml.hidden=!!API}
 var pay=$('pvpay');if(pay){pay.hidden=!API;payLabel(pay);pay.disabled=false}
-var nt=$('pvnote');if(nt)nt.hidden=!API;
+var nt=$('pvnote');if(nt){nt.hidden=!API;var ns=nt.querySelector('span');if(ns)ns.textContent='Pagas en el sitio seguro de '+(mon==='ARS'?'Mercado Pago':'PayPal')+'. Al terminar, descargas tus PDF aquí mismo y no vencen.'}
 $('pverr').textContent='';
 box.classList.add('show');document.documentElement.style.overflow='hidden'}
 var LOCK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
@@ -82,7 +82,7 @@ var pay=$('pvpay');
 if(pay)pay.addEventListener('click',function(){var items=sel.c.map(function(i){return{id:i,k:'c'}}).concat(sel.d.map(function(i){return{id:i,k:'d'}}),sel.r.map(function(i){return{id:i,k:'r'}}));
 pay.disabled=true;pay.textContent=mon==='ARS'?'Abriendo Mercado Pago...':'Abriendo PayPal...';
 fetch(API+'/api/crear-pago',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:items,moneda:mon})}).then(function(r){return r.json()}).then(function(j){
-if(j&&j.url){window.location.href=j.url}else{throw 0}}).catch(function(){pay.disabled=false;payLabel(pay);$('pverr').textContent='No pudimos iniciar el pago. Intenta de nuevo en unos minutos.'})});
+if(j&&j.url){window.location.href=j.url}else{throw j&&j.detalle?String(j.detalle):0}}).catch(function(e){pay.disabled=false;payLabel(pay);$('pverr').textContent='No pudimos iniciar el pago. Intenta de nuevo en unos minutos.'+(typeof e==='string'?' ('+e+')':'')})});
 $('pvgo').addEventListener('click',openSheet);
 $('pvclose').addEventListener('click',closeSheet);
 var more=$('pvmore');if(more)more.addEventListener('click',closeSheet);
