@@ -1,0 +1,43 @@
+/* Tablas con el diseño nuevo: color por fila, esquinas redondeadas, tipografía legible */
+.card table:not(.ox-t):not(.tabla-trig):not(.tabla-subniveles):not(.planetas-tabla),
+table.exp-tabla, table.guia-tabla{
+  border-collapse:separate !important;border-spacing:0 !important;width:100%;
+  border:1.5px solid #D8D3C4 !important;border-radius:14px;overflow:hidden;
+  background:#fff;font-family:'Inter',system-ui,sans-serif !important;font-size:14px !important;
+  margin:10px 0 6px;
+}
+.card table:not(.ox-t):not(.tabla-trig):not(.tabla-subniveles):not(.planetas-tabla) th,
+.card table:not(.ox-t):not(.tabla-trig):not(.tabla-subniveles):not(.planetas-tabla) td,
+table.exp-tabla th, table.exp-tabla td, table.guia-tabla th, table.guia-tabla td{
+  border:none !important;border-bottom:1px solid #EFE9D8 !important;
+  padding:11px 12px !important;text-align:center;white-space:normal !important;
+  font-family:inherit !important;color:#1C2733;vertical-align:middle;
+}
+.card table tr:last-child > *{border-bottom:none !important;}
+/* encabezado */
+.card table thead th, .card table tr:first-child:has(> th + th) > th,
+table.exp-tabla thead th, table.guia-tabla thead th{
+  background:#1C2733 !important;color:#fff !important;font-weight:700;text-align:center;
+  font-size:12.5px !important;letter-spacing:.03em;
+}
+/* primera columna: etiqueta con color distinto por fila */
+.card table tbody tr:nth-child(5n+1), table.exp-tabla tr:nth-child(5n+1){--c:#B8842E;--t:#FBF3E2;}
+.card table tbody tr:nth-child(5n+2), table.exp-tabla tr:nth-child(5n+2){--c:#2F6B5E;--t:#E6F2EE;}
+.card table tbody tr:nth-child(5n+3), table.exp-tabla tr:nth-child(5n+3){--c:#7A4FB0;--t:#F0EAF8;}
+.card table tbody tr:nth-child(5n+4), table.exp-tabla tr:nth-child(5n+4){--c:#2A6FA8;--t:#E5F0F9;}
+.card table tbody tr:nth-child(5n+5), table.exp-tabla tr:nth-child(5n+5){--c:#C0562E;--t:#FBEAE3;}
+.card table tbody tr > :first-child, table.exp-tabla tr:not(:first-child) > :first-child{
+  background:var(--t,#FBF3E2) !important;color:var(--c,#B8842E) !important;
+  font-weight:700;text-align:left;border-left:5px solid var(--c,#B8842E) !important;
+}
+.card table tbody tr > :not(:first-child), table.exp-tabla tr:not(:first-child) > :not(:first-child){
+  background:color-mix(in srgb,var(--t,#FBF3E2) 30%,#fff) !important;
+}
+@media (max-width:480px){
+  .card table th,.card table td{padding:9px 8px !important;font-size:13px !important;}
+}
+/* tablas que ya tenían color: solo se redondean las esquinas */
+table.planetas-tabla,table.tabla-subniveles,table.ox-t,table.tabla-trig{
+  border-collapse:separate !important;border-spacing:0 !important;border-radius:14px;overflow:hidden;
+  border:1.5px solid #D8D3C4;
+}
