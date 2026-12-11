@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -648,6 +648,10 @@
         <tr><th>P(X)</th><td>0,25</td><td>0,50</td><td>0,25</td></tr>
       </table></div>
       <p class="var-list">Las probabilidades de todos los valores siempre suman 1.</p>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Tira una moneda 10 veces y cuenta las caras. Cada tirada es independiente y solo tiene dos resultados. La distribución binomial te dice qué tan probable es obtener 0, 1, 2… hasta 10 caras.
+      </div>
     </div>
 
     <div class="card" data-tag="Concepto">
@@ -680,6 +684,25 @@
       <button class="calc-btn" onclick="galtonReset()">Vaciar</button>
       <svg id="gq-svg" viewBox="0 0 320 170" style="width:100%;max-width:520px;display:block;margin:8px auto;"></svg>
       <div class="readout show" id="gq-out"></div>
+    </div>
+
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Se tira una moneda 3 veces. ¿Cuál es la probabilidad de obtener exactamente 2 caras?</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Identifica los datos</span><p>n = 3 pruebas, p = 0,5 de éxito (cara), k = 2 éxitos.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Escribe la fórmula</span><p>P(X = k) = C(n,k) · pᵏ · qⁿ⁻ᵏ, con C(3,2) = 3</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Calcula</span><p>P = 3 · 0,5² · 0,5 = 3 · 0,125 = <strong>0,375</strong>, es decir 37,5 %.</p></div>
+        </div>
+      </div>
     </div>
 
     <div class="card exercises" data-tag="Ejercicios">
@@ -752,6 +775,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>La binomial modela cuántos productos defectuosos hay en un lote, cuántas personas responden una encuesta o cuántos aciertos esperas por azar en un examen. Entenderla permite distinguir la suerte de lo que realmente sabes.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuándo una situación es binomial?</h3>
+    <p>Cuando hay un número fijo de pruebas, cada una con solo dos resultados, con la misma probabilidad de éxito y siendo independientes entre sí.</p>
+    <h3>¿Cómo se calcula el valor esperado?</h3>
+    <p>En una binomial, E(X) = n · p. Con 10 tiradas de moneda, E = 10 · 0,5 = 5 caras.</p>
+    <h3>¿El valor esperado tiene que ser un valor posible?</h3>
+    <p>No. Es el promedio a largo plazo: en un dado el valor esperado es 3,5, que nunca sale.</p>
   </div>
 
   <div class="related">

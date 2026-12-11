@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -647,6 +647,10 @@
         <tr><th>Coloide</th><td>partículas de 1 a 1.000 nm. Parece homogéneo pero dispersa la luz (efecto Tyndall). Ejemplo: leche, gelatina, niebla.</td></tr>
         <tr><th>Suspensión</th><td>partículas mayores que 1.000 nm. Se ve turbia y se separa al reposar. Ejemplo: agua con arena, barro.</td></tr>
       </table></div>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Revuelve arena en agua: se hunde enseguida (suspensión). Revuelve azúcar: desaparece y no se ve nada (solución). La leche está en el medio: parece uniforme, pero sus partículas son lo bastante grandes como para dispersar la luz. Eso es un coloide.
+      </div>
     </div>
     <div class="card" data-tag="Simulador">
       <h2>¿Qué tipo de mezcla es?</h2>
@@ -664,6 +668,25 @@
       <button class="calc-btn" type="button" onclick="co_next()">Otra pregunta</button>
       <p class="var-list" id="co-score"></p>
     </div>
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Una mezcla tiene partículas de 0,5 nm. ¿Qué tipo de mezcla es?</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Recuerda las categorías por tamaño</span><p>Solución: menos de 1 nm. Coloide: entre 1 nm y 1000 nm. Suspensión: más de 1000 nm.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Compara</span><p>0,5 nm es menor que 1 nm.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Concluye</span><p>Es una <strong>solución</strong>: transparente y estable, y no dispersa la luz.</p></div>
+        </div>
+      </div>
+    </div>
+
     <div class="card exercises" data-tag="Ejercicios">
       <h2>Ejercicios con respuesta</h2>
       <ol>
@@ -713,6 +736,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>La leche, la niebla, la gelatina y la mayonesa son coloides. Entenderlos explica cosas cotidianas y se aplica en alimentos, medicina y pinturas.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Qué es el efecto Tyndall?</h3>
+    <p>Es la dispersión de la luz por las partículas de un coloide: por eso se ve el haz de una linterna en la niebla.</p>
+    <h3>¿La gelatina es un coloide?</h3>
+    <p>Sí: es un gel, un coloide con una fase sólida dispersa en un líquido.</p>
+    <h3>¿La mayonesa es una solución?</h3>
+    <p>No, es una emulsión (un coloide de líquido en líquido): gotitas de aceite dispersas en agua.</p>
   </div>
 
   <div class="related">

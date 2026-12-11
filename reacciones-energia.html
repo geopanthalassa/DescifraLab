@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -646,6 +646,10 @@
         <tr><th>Exotérmica</th><td>libera energía al entorno, normalmente como calor. Los productos tienen menos energía que los reactivos. ΔH es negativo. Ejemplo: la combustión.</td></tr>
         <tr><th>Endotérmica</th><td>absorbe energía del entorno. Los productos tienen más energía que los reactivos. ΔH es positivo. Ejemplo: la fotosíntesis.</td></tr>
       </table></div>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Romper un enlace es como estirar un resorte: cuesta energía. Formar un enlace es soltarlo: devuelve energía. Si al final se soltó más energía de la que se gastó en estirar, la reacción entrega calor (exotérmica); si se gastó más de la que se recuperó, la reacción absorbe calor (endotérmica).
+      </div>
     </div>
     <div class="card" data-tag="Simulador">
       <h2>Diagrama de energía</h2>
@@ -663,6 +667,25 @@
       <button class="calc-btn" type="button" onclick="re_next()">Otra pregunta</button>
       <p class="var-list" id="re-score"></p>
     </div>
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Una reacción tiene ΔH = −120 kJ. ¿Es exotérmica o endotérmica?</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Mira el signo de ΔH</span><p>ΔH es negativo.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Interpreta el signo</span><p>ΔH negativo significa que el sistema pierde energía hacia el entorno.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Concluye</span><p>Es una reacción <strong>exotérmica</strong>: libera 120 kJ.</p></div>
+        </div>
+      </div>
+    </div>
+
     <div class="card exercises" data-tag="Ejercicios">
       <h2>Ejercicios con respuesta</h2>
       <ol>
@@ -707,6 +730,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>Explica por qué algunas reacciones calientan (el gas de la cocina), otras enfrían (las bolsas de frío) y cómo se mide el calor de una reacción.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>Una bolsa de frío instantáneo se enfría. ¿Qué tipo de proceso es?</h3>
+    <p>Endotérmico: absorbe calor del entorno, y por eso la bolsa se siente fría.</p>
+    <h3>¿Qué significa ΔH?</h3>
+    <p>La variación de entalpía: el calor intercambiado a presión constante. Es negativa si se libera y positiva si se absorbe.</p>
+    <h3>Si una reacción libera energía, ¿por qué a veces necesita una chispa para empezar?</h3>
+    <p>Porque hace falta una energía de activación para empezar a romper los enlaces de los reactivos.</p>
   </div>
 
   <div class="related">

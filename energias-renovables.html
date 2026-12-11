@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -646,6 +646,10 @@
         <div class="exp-caja exp-sube"><strong>No renovables</strong><br>Se agotan o tardan millones de años en formarse: petróleo, gas, carbón y uranio.</div>
       </div>
       <p class="var-list">La <strong>matriz energética</strong> es el conjunto de fuentes que usa un país para obtener energía. La <strong>matriz eléctrica</strong> es la parte que se usa para generar electricidad.</p>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Las renovables son como un sueldo que se cobra todos los meses: el Sol, el viento y el agua se reponen. Los combustibles fósiles son como los ahorros de millones de años: se gastan más rápido de lo que se acumulan.
+      </div>
     </div>
 
     <div class="card" data-tag="Concepto">
@@ -674,6 +678,25 @@
       <div class="exp-sl"><label>Consumo de la casa: <span id="p-cv">300</span> kWh por mes</label><input type="range" id="p-c" min="100" max="900" step="10" value="300"></div>
       <div class="exp-sl"><label>Horas de sol pico: <span id="p-hv">5</span> h por día</label><input type="range" id="p-h" min="3" max="7" step="0.5" value="5"></div>
       <div class="readout show" id="p-out"></div>
+    </div>
+
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Un panel de 2 m² con rendimiento del 20 % recibe 1000 W/m². ¿Qué potencia entrega?</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Escribe la fórmula</span><p>P = I · A · η</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Reemplaza los datos</span><p>I = 1000 W/m², A = 2 m², η = 0,20</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Calcula</span><p>P = 1000 · 2 · 0,20 = <strong>400 W</strong></p></div>
+        </div>
+      </div>
     </div>
 
     <div class="card exercises" data-tag="Ejercicios">
@@ -750,6 +773,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>Permite interpretar las noticias de energía, comparar fuentes con números y decidir con criterio, por ejemplo cuántos paneles conviene instalar en una casa o una escuela.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Renovable quiere decir sin impacto ambiental?</h3>
+    <p>No. Las renovables también tienen impactos: ocupan terreno, usan materiales y hay que gestionar sus residuos al final de su vida útil.</p>
+    <h3>¿Qué es el factor de capacidad?</h3>
+    <p>Es la fracción del tiempo, en promedio, en que una central equivale a funcionar a plena potencia. Un parque eólico no siempre tiene viento.</p>
+    <h3>¿Por qué no se usa solo energía solar?</h3>
+    <p>Porque no hay sol de noche ni con nubes. Hace falta combinarla con otras fuentes o con almacenamiento.</p>
   </div>
 
   <div class="related">

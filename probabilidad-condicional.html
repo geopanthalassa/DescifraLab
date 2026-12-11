@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -646,6 +646,10 @@
         <div class="exp-caja exp-sube"><strong>P(A)</strong><br>Se mira todo el universo.<br>Ejemplo: sacar un número par en un dado = 3/6.</div>
         <div class="exp-caja exp-baja"><strong>P(A | B)</strong><br>Se mira solo dentro de B.<br>Ejemplo: par sabiendo que salió más de 3: de {4, 5, 6} son pares 4 y 6 = 2/3.</div>
       </div>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Saber que ya ocurrió B es como que te achiquen el mapa: ya no miras todos los casos posibles, solo los que están dentro de B. La probabilidad condicional se calcula dentro de ese universo más chico.
+      </div>
     </div>
 
     <div class="card" data-tag="Concepto">
@@ -685,6 +689,25 @@
       </div>
       <div class="readout" id="i-out"></div>
       <p class="var-list" id="i-score"></p>
+    </div>
+
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Se lanza un dado. ¿Cuál es la probabilidad de que salga par, sabiendo que salió más de 3?</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Reduce el universo</span><p>Salió más de 3: los casos posibles son {4, 5, 6}.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Cuenta los casos favorables</span><p>De esos tres, son pares el 4 y el 6: 2 casos.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Calcula</span><p>P = 2 ÷ 3 ≈ <strong>66,7 %</strong></p></div>
+        </div>
+      </div>
     </div>
 
     <div class="card exercises" data-tag="Ejercicios">
@@ -770,6 +793,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>Los diagnósticos médicos, los filtros de spam, los seguros y las predicciones del clima usan probabilidad condicional. Entenderla evita errores muy comunes, como creer que un test positivo significa casi con seguridad estar enfermo.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿P(A | B) es lo mismo que P(B | A)?</h3>
+    <p>No. Por ejemplo, la probabilidad de que un animal sea perro sabiendo que es mamífero no es la misma que la de que sea mamífero sabiendo que es perro.</p>
+    <h3>¿Cuándo dos sucesos son independientes?</h3>
+    <p>Cuando saber que ocurrió uno no cambia la probabilidad del otro: P(A | B) = P(A).</p>
+    <h3>¿Para qué sirve una tabla de contingencia?</h3>
+    <p>Para contar casos que cumplen dos características a la vez y calcular fácilmente probabilidades condicionales a partir de esos conteos.</p>
   </div>
 
   <div class="related">

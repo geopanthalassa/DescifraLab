@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -647,6 +647,10 @@
         <tr><th>−2⁴</th><td>−(2 · 2 · 2 · 2) = −16</td></tr>
       </table></div>
       <p class="var-list">Cuidado con los paréntesis: (−2)⁴ y −2⁴ no son lo mismo. Una base negativa con exponente par da positivo, y con exponente impar da negativo.</p>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Una potencia es como una fila de baldosas: 3² son 3 filas de 3 baldosas, o sea un cuadrado de 9. Y 3³ es un cubo hecho con 3 capas de ese cuadrado. La raíz hace el camino de vuelta: si tienes 9 baldosas formando un cuadrado, la raíz cuadrada te dice cuántas hay por lado.
+      </div>
     </div>
 
     <div class="card" data-tag="Concepto">
@@ -694,6 +698,25 @@
       </div>
       <button class="calc-btn" onclick="calcBasico()">Calcular</button>
       <div class="readout" id="b-out"></div>
+    </div>
+
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Simplifica 2³ · 2⁴ ÷ 2².</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Mira que la base sea la misma</span><p>Los tres factores tienen base 2, entonces se pueden usar las propiedades.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Multiplica: suma los exponentes</span><p>2³ · 2⁴ = 2³⁺⁴ = 2⁷</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Divide: resta los exponentes</span><p>2⁷ ÷ 2² = 2⁷⁻² = 2⁵ = <strong>32</strong></p></div>
+        </div>
+      </div>
     </div>
 
     <div class="card exercises" data-tag="Ejercicios">
@@ -783,6 +806,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>Las potencias aparecen en áreas y volúmenes, en la notación científica de la física y la química, en el crecimiento exponencial y en el interés compuesto. Las raíces aparecen en Pitágoras, en la fórmula cuadrática y en la desviación estándar.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Por qué a⁰ = 1?</h3>
+    <p>Porque aᵐ ÷ aᵐ = aᵐ⁻ᵐ = a⁰, y cualquier número distinto de cero dividido por sí mismo da 1.</p>
+    <h3>¿Por qué no existe √(−4) en los reales?</h3>
+    <p>Porque ningún número real elevado al cuadrado da un resultado negativo: (−2)² = 4 y 2² = 4.</p>
+    <h3>¿√(a²) es siempre igual a a?</h3>
+    <p>No. √(a²) = |a|. Por ejemplo, √((−3)²) = √9 = 3, no −3.</p>
   </div>
 
   <div class="related">

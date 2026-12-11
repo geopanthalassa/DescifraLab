@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -642,6 +642,10 @@
       <h2>Qué significa que sean congruentes</h2>
       <p>Dos triángulos son <strong>congruentes</strong> (se escribe △ABC ≅ △DEF) si tienen la misma forma y el mismo tamaño: uno se puede superponer exactamente sobre el otro, moviéndolo, girándolo o dándolo vuelta. Entonces sus tres lados y sus tres ángulos coinciden uno a uno.</p>
       <p class="var-list">No hace falta comprobar los seis datos. Alcanza con tres datos bien elegidos: son los criterios de congruencia.</p>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Dos triángulos congruentes son como dos piezas hechas con el mismo molde: puedes apoyar una sobre la otra y encajan exactamente, aunque estén giradas o dadas vuelta.
+      </div>
     </div>
 
     <div class="card" data-tag="Concepto">
@@ -682,6 +686,25 @@
       <div class="readout" id="g-out"></div>
       <button class="calc-btn" onclick="gNuevo()">Otro caso</button>
       <p class="var-list" id="g-score"></p>
+    </div>
+
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Dos triángulos tienen lados de 6, 8 y 10 cm. ¿Son congruentes? ¿Por qué criterio?</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Compara los lados</span><p>Los dos triángulos tienen lados de 6 cm, 8 cm y 10 cm.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Busca el criterio</span><p>Los tres lados son iguales: se cumple el criterio LLL.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Concluye</span><p>Sí, son congruentes <strong>por LLL</strong>; sus ángulos correspondientes también son iguales.</p></div>
+        </div>
+      </div>
     </div>
 
     <div class="card exercises" data-tag="Ejercicios">
@@ -760,6 +783,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>La congruencia es la base de las demostraciones en geometría y de la construcción: un puente de vigas triangulares es rígido porque con tres lados dados el triángulo no puede deformarse (LLL). También se usa en topografía y en planos.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Por qué no existe el criterio AAA?</h3>
+    <p>Porque dos triángulos con los mismos ángulos pueden tener distinto tamaño: son semejantes, pero no congruentes.</p>
+    <h3>¿Por qué LLA no sirve siempre?</h3>
+    <p>Porque con dos lados y un ángulo que no está entre ellos puede haber 0, 1 o 2 triángulos posibles (caso ambiguo).</p>
+    <h3>¿Qué significa "ángulo comprendido" en LAL?</h3>
+    <p>Es el ángulo que está entre los dos lados dados, formado por ellos.</p>
   </div>
 
   <div class="related">

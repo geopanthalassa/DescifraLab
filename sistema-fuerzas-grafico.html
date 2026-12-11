@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -645,6 +645,10 @@
         <tr><th>Escala E = 5 N/cm</th><td>15 N se dibuja con 3 cm.</td></tr>
         <tr><th>Escala E = 20 N/cm</th><td>60 N se dibuja con 3 cm.</td></tr>
       </table></div>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Dos personas empujan un carrito. Si empujan en el mismo sentido, sus fuerzas se suman. Si lo hacen en sentidos opuestos, se restan. La resultante es el empuje único que produciría el mismo efecto que los dos juntos, y se ubica más cerca de quien empuja más fuerte.
+      </div>
     </div>
     <div class="card" data-tag="Concepto">
       <h2>Fuerzas paralelas: sentido y resultante</h2>
@@ -721,6 +725,25 @@
       <h2>Ejercicios de fuerzas paralelas (con dibujo)</h2>
 <p>Toca "Ver respuesta" para ver el resultado y el dibujo con escala.</p>
     </div>
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Dos fuerzas paralelas del mismo sentido, de 30 N y 20 N, están separadas 10 cm. Halla la resultante y su posición.</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Suma las fuerzas</span><p>R = 30 + 20 = <strong>50 N</strong>, con el mismo sentido que las dos.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Plantea el equilibrio de momentos</span><p>30 · x₁ = 20 · x₂, con x₁ + x₂ = 10 cm</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Resuelve</span><p>x₁ = 20 · 10 ÷ 50 = <strong>4 cm</strong> de la fuerza de 30 N (y 6 cm de la de 20 N).</p></div>
+        </div>
+      </div>
+    </div>
+
     <div class="card exercises" data-tag="Ejercicios">
       <h2>Resueltos: paralelas</h2>
       <ol>
@@ -756,6 +779,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>En la vida real casi nunca actúa una sola fuerza: una viga apoyada, un puente, dos personas cargando algo. Saber dónde va la resultante permite saber dónde apoyar o sostener.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Qué es la resultante?</h3>
+    <p>Es la fuerza única que produce el mismo efecto que todas las fuerzas del sistema juntas.</p>
+    <h3>¿Para qué sirve la escala en el dibujo?</h3>
+    <p>Para que la longitud de la flecha represente la intensidad de la fuerza: por ejemplo, 1 cm = 10 N.</p>
+    <h3>¿Qué pasa si las fuerzas paralelas tienen sentidos opuestos?</h3>
+    <p>La resultante es la diferencia de las intensidades, tiene el sentido de la mayor y queda fuera del segmento, del lado de la fuerza mayor.</p>
   </div>
 
   <div class="related">

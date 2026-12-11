@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -643,6 +643,10 @@
     <div class="card" data-tag="Concepto">
       <h2>Mineral y roca no son lo mismo</h2>
       <p>Un <strong>mineral</strong> es una sustancia sólida natural, con composición química definida y una estructura interna ordenada (cristalina). Una <strong>roca</strong> es un agregado de uno o varios minerales. El granito, por ejemplo, es una roca formada por cuarzo, feldespato y mica.</p>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Un mineral es como un ingrediente (harina, azúcar) y una roca es como la torta: un conjunto de ingredientes mezclados. El granito es una roca hecha de varios minerales, como cuarzo, feldespato y mica.
+      </div>
     </div>
 
     <div class="card" data-tag="Concepto">
@@ -689,6 +693,25 @@
       <div class="readout" id="r-out"></div>
       <button class="calc-btn" onclick="rNuevo()">Otra roca</button>
       <p class="var-list" id="r-score"></p>
+    </div>
+
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">¿Puede una navaja de acero (dureza aproximada 5,5) rayar el cuarzo (dureza 7)?</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Recuerda la regla de Mohs</span><p>Un mineral raya a otro de dureza menor o igual, y no puede rayar a uno de dureza mayor.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Compara las durezas</span><p>Navaja ≈ 5,5 y cuarzo = 7: la navaja tiene menos dureza.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Concluye</span><p><strong>No</strong>: la navaja no raya el cuarzo; en cambio, el cuarzo sí raya la navaja.</p></div>
+        </div>
+      </div>
     </div>
 
     <div class="card exercises" data-tag="Ejercicios">
@@ -761,6 +784,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>Reconocer minerales es la base de la geología y de la minería. Identificar un mineral con una navaja, una placa de porcelana y una probeta permite saber de qué está hecho un terreno antes de usar equipos costosos.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuál es la diferencia entre mineral y roca?</h3>
+    <p>El mineral tiene composición química definida y estructura cristalina. La roca es un conjunto de uno o más minerales.</p>
+    <h3>¿Cuáles son los tres tipos de roca?</h3>
+    <p>Ígneas (se forman al enfriarse el magma o la lava), sedimentarias (se forman al acumularse y compactarse sedimentos) y metamórficas (se transforman por presión y temperatura).</p>
+    <h3>¿Por qué el diamante y el grafito son tan distintos si ambos son carbono?</h3>
+    <p>Porque los átomos están ordenados de manera distinta: la estructura interna determina las propiedades.</p>
   </div>
 
   <div class="related">

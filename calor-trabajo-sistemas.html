@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -642,6 +642,10 @@
     <div class="card" data-tag="Concepto">
       <h2>Dos formas de transferir energía</h2>
       <p>La energía pasa de un cuerpo a otro de dos maneras. Como <strong>trabajo (W)</strong>: una fuerza que mueve algo, W = F · d. Como <strong>calor (Q)</strong>: se transfiere por una diferencia de temperatura, de lo caliente a lo frío. Ninguna de las dos es una "cosa que el cuerpo tiene": son <strong>formas de transferir</strong> energía.</p>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Piensa en una cuenta bancaria. Los depósitos y las extracciones son el calor y el trabajo: transferencias de energía. El saldo es la energía interna. Nadie "tiene calor": lo que tiene es energía interna, y el calor es la energía mientras pasa de un cuerpo a otro.
+      </div>
     </div>
     <div class="card" data-tag="Concepto">
       <h2>Sistemas abiertos, cerrados y aislados</h2>
@@ -661,6 +665,25 @@
       <button class="calc-btn" type="button" onclick="ct_next()">Otra pregunta</button>
       <p class="var-list" id="ct-score"></p>
     </div>
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Calienta 2 kg de agua de 20 °C a 70 °C. ¿Cuánto calor necesita? (c = 4,18 J/g·°C)</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Pasa la masa a gramos y calcula ΔT</span><p>m = 2000 g; ΔT = 70 − 20 = 50 °C</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Usa la fórmula</span><p>Q = m · c · ΔT</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Reemplaza y calcula</span><p>Q = 2000 · 4,18 · 50 = <strong>418.000 J = 418 kJ</strong></p></div>
+        </div>
+      </div>
+    </div>
+
     <div class="card exercises" data-tag="Ejercicios">
       <h2>Ejercicios con respuesta</h2>
       <ol>
@@ -709,6 +732,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>Todo lo que usa energía, desde un motor hasta tu cuerpo, se describe con estos conceptos: qué sistema miras, cuánto calor entra o sale y cuánto trabajo se hace.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Un cuerpo "tiene" calor?</h3>
+    <p>No. Tiene energía interna. El calor es la energía que pasa de un cuerpo a otro por una diferencia de temperatura.</p>
+    <h3>¿Qué signo tienen Q y W en el primer principio?</h3>
+    <p>En esta página, Q es positivo si el sistema recibe calor y W es positivo si el sistema hace trabajo sobre el entorno: ΔU = Q − W.</p>
+    <h3>¿Un termo es un sistema aislado?</h3>
+    <p>Casi: reduce mucho el intercambio de calor, pero con el tiempo igual se enfría. Un sistema perfectamente aislado es un modelo ideal.</p>
   </div>
 
   <div class="related">

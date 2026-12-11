@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -647,6 +647,10 @@
         <tr><th>Período</th><td>fila horizontal; indica cuántas capas de electrones tiene el átomo</td></tr>
         <tr><th>Grupo</th><td>columna vertical; en los grupos 1, 2 y 13 a 18 el último dígito del grupo es la cantidad de electrones de valencia (grupo 1: 1, grupo 17: 7)</td></tr>
       </table></div>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        La tabla es como un edificio de departamentos. Cada período es un piso (indica cuántas capas de electrones tiene el átomo) y cada grupo es una columna de departamentos con el mismo número de electrones de valencia. Por eso los elementos de una misma columna se comportan de manera parecida.
+      </div>
     </div>
 
     <div class="card" data-tag="Simulador">
@@ -678,6 +682,25 @@
       <div class="readout" id="g-out"></div>
       <button class="calc-btn" onclick="gNuevo()">Otro elemento</button>
       <p class="var-list" id="g-score"></p>
+    </div>
+
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">El sodio (Na) está en el grupo 1 y en el período 3. ¿Cuántos electrones de valencia y cuántas capas tiene?</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Usa el grupo</span><p>Los elementos del grupo 1 tienen 1 electrón de valencia.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Usa el período</span><p>El período 3 indica que el átomo tiene 3 capas de electrones.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Concluye</span><p>El sodio tiene <strong>1 electrón de valencia y 3 capas</strong>.</p></div>
+        </div>
+      </div>
     </div>
 
     <div class="card exercises" data-tag="Ejercicios">
@@ -748,6 +771,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>Con solo mirar la posición de un elemento puedes predecir cuántos enlaces forma, si pierde o gana electrones y cómo se comporta. Es el mapa que ordena toda la química.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Por qué los elementos de un mismo grupo se parecen?</h3>
+    <p>Porque tienen la misma cantidad de electrones de valencia, y esos son los que intervienen en las reacciones.</p>
+    <h3>¿Cómo varía la electronegatividad en la tabla?</h3>
+    <p>Aumenta hacia la derecha en un período y hacia arriba en un grupo. El flúor es el más electronegativo.</p>
+    <h3>¿Qué son los metaloides?</h3>
+    <p>Elementos con propiedades intermedias entre metales y no metales, como el silicio. Algunos son semiconductores.</p>
   </div>
 
   <div class="related">

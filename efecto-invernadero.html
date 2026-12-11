@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -648,6 +648,10 @@
         <tr><th>Con atmósfera</th><td>unos 15 °C de promedio</td></tr>
       </table></div>
       <p class="var-list">Sin el efecto invernadero natural, la Tierra sería un planeta helado. El problema no es el efecto en sí, sino que se intensifique.</p>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Piensa en un auto cerrado al sol. La luz entra fácil por los vidrios, pero el calor sale con dificultad, y adentro hace más calor que afuera. Los gases de efecto invernadero hacen de vidrio: dejan pasar la luz del Sol y retienen parte del calor que devuelve la Tierra.
+      </div>
     </div>
 
     <div class="card" data-tag="Concepto">
@@ -674,6 +678,25 @@
       <div class="exp-sl"><label>CO₂: <span id="e-cv">427</span> ppm</label><input type="range" id="e-c" min="280" max="800" step="1" value="427"></div>
       <svg id="e-svg" viewBox="0 0 320 230" style="width:100%;max-width:440px;display:block;margin:10px auto;border:1.5px solid var(--line);background:#fff" role="img" aria-label="Esquema del efecto invernadero"></svg>
       <div class="readout show" id="e-out"></div>
+    </div>
+
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Calcula el forzamiento radiativo de una duplicación del CO₂.</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Escribe la fórmula</span><p>ΔF = 5,35 · ln(C ÷ C₀)</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Duplicar significa C ÷ C₀ = 2</span><p>ΔF = 5,35 · ln 2</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Calcula</span><p>ln 2 ≈ 0,693, entonces ΔF ≈ 5,35 · 0,693 ≈ <strong>3,7 W/m²</strong></p></div>
+        </div>
+      </div>
     </div>
 
     <div class="card exercises" data-tag="Ejercicios">
@@ -750,6 +773,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>Es la base científica para entender las noticias sobre clima, las metas de reducción de emisiones y el papel de las energías renovables y de la energía nuclear. Conecta la química de las moléculas con la física de la radiación.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿El efecto invernadero es malo?</h3>
+    <p>No: es natural y necesario. Sin él la temperatura promedio sería de unos −18 °C. El problema es que las emisiones humanas lo intensifican.</p>
+    <h3>¿Es lo mismo que el agujero de la capa de ozono?</h3>
+    <p>No, son problemas distintos. El efecto invernadero tiene que ver con el calor retenido; el ozono, con la radiación ultravioleta.</p>
+    <h3>Si el vapor de agua es el gas más abundante, ¿por qué se habla tanto del CO₂?</h3>
+    <p>Porque la cantidad de vapor de agua depende de la temperatura (la amplifica), mientras que el CO₂ que emitimos es lo que provoca el cambio inicial.</p>
   </div>
 
   <div class="related">

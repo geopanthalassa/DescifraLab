@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -648,6 +648,10 @@
         <tr><th>General</th><td>A x + B y + C = 0.</td></tr>
         <tr><th>Segmentaria</th><td>x/a + y/b = 1 (a y b son donde corta a los ejes).</td></tr>
       </table></div>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Imagina un cucurucho de helado y un cuchillo. Un corte horizontal deja un círculo, uno inclinado deja una elipse, uno paralelo a la pared del cono deja una parábola y uno vertical deja una hipérbola. Esas son las cónicas.
+      </div>
     </div>
     <div class="card" data-tag="Juego">
       <h2>Juego: ¿qué cónica es?</h2>
@@ -658,6 +662,25 @@
       <button class="calc-btn" type="button" onclick="rc_next()">Otra pregunta</button>
       <p class="var-list" id="rc-score"></p>
     </div>
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Una recta pasa por (1; 2) y tiene pendiente 3. Escribe su ecuación.</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Elige la forma punto–pendiente</span><p>y − y₀ = m · (x − x₀)</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Reemplaza los datos</span><p>y − 2 = 3 · (x − 1)</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Despeja y</span><p>y = 3x − 3 + 2 = <strong>3x − 1</strong></p></div>
+        </div>
+      </div>
+    </div>
+
     <div class="card exercises" data-tag="Ejercicios">
       <h2>Ejercicios con respuesta</h2>
       <ol>
@@ -705,6 +728,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>Las cónicas aparecen en las órbitas de los planetas, las antenas parabólicas y los puentes; las rectas, en cualquier relación lineal.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Qué forma de la recta conviene usar?</h3>
+    <p>La punto–pendiente cuando tienes un punto y la pendiente; la explícita para graficar con facilidad; la general cuando necesitas una forma estándar.</p>
+    <h3>¿Qué curva es x² + y² = 25?</h3>
+    <p>Una circunferencia con centro en el origen y radio 5.</p>
+    <h3>¿Cómo distingo una elipse de una hipérbola?</h3>
+    <p>En la ecuación general, si los coeficientes de x² e y² tienen el mismo signo es una elipse (o circunferencia); si tienen signos opuestos es una hipérbola.</p>
   </div>
 
   <div class="related">

@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -648,6 +648,10 @@
         <tr><th>Epicentro</th><td>Punto de la superficie justo arriba del foco</td></tr>
       </table></div>
       <p class="var-list">En Sudamérica, la placa de Nazca se hunde bajo la placa sudamericana. Esa subducción levantó la cordillera de los Andes y es la causa de los grandes terremotos de Chile y de Argentina.</p>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Tira una piedra a un estanque: las ondas se alejan desde el punto del impacto. Un sismo hace algo parecido bajo tierra, y dos tipos de onda viajan a distinta velocidad. La diferencia en su hora de llegada permite saber qué tan lejos ocurrió.
+      </div>
     </div>
 
     <div class="card" data-tag="Concepto">
@@ -674,6 +678,25 @@
         <div class="exp-caja exp-sube"><strong>Intensidad</strong><br>Mide los efectos en un lugar: cuánto se sintió y qué daño hizo. Cambia con la distancia y el tipo de suelo.</div>
       </div>
       <p>La escala de magnitud es <strong>logarítmica</strong>. Cada punto más de magnitud significa que las ondas tienen 10 veces más amplitud y que se libera unas 32 veces más energía. El terremoto de Valdivia (Chile, 1960) fue de magnitud 9,5 y es el mayor registrado con instrumentos.</p>
+    </div>
+
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Las ondas P viajan a 6 km/s y las S a 3,5 km/s. Si la S llega 20 s después que la P, ¿a qué distancia fue el sismo?</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Plantea la diferencia de tiempos</span><p>t<sub>S</sub> − t<sub>P</sub> = d ÷ 3,5 − d ÷ 6 = 20</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Saca factor común</span><p>d · (1 ÷ 3,5 − 1 ÷ 6) = d · 0,119 = 20</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Despeja</span><p>d = 20 ÷ 0,119 ≈ <strong>168 km</strong></p></div>
+        </div>
+      </div>
     </div>
 
     <div class="card exercises" data-tag="Ejercicios">
@@ -751,6 +774,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>Los sismógrafos permiten localizar terremotos en minutos, y las normas de construcción sismorresistente se diseñan con estos datos. También se usan ondas sísmicas para conocer el interior de la Tierra.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuál es la diferencia entre epicentro e hipocentro?</h3>
+    <p>El hipocentro es el punto del interior de la Tierra donde se libera la energía. El epicentro es el punto de la superficie que está justo encima.</p>
+    <h3>¿Magnitud e intensidad son lo mismo?</h3>
+    <p>No. La magnitud mide la energía liberada por el sismo (un valor único). La intensidad mide los efectos en cada lugar y cambia según la distancia.</p>
+    <h3>¿Por qué las ondas S no atraviesan líquidos?</h3>
+    <p>Porque son ondas transversales y los líquidos no pueden transmitir ese tipo de movimiento. Así se descubrió que el núcleo externo de la Tierra es líquido.</p>
   </div>
 
   <div class="related">

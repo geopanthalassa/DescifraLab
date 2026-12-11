@@ -423,7 +423,7 @@
   footer a:hover{color:var(--ink);}
   .lim-sel{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 10px;font-family:'Inter',sans-serif;font-size:15px;background:#fff;color:var(--ink);}
   .exp-tabla{border-collapse:collapse;width:100%;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:13px;}
-  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap;}
+  .exp-tabla th,.exp-tabla td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:normal;}
   .exp-tabla th{background:#F6F1E3;text-align:left;}
   .exp-sl{margin-top:12px;}
   .exp-sl label{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:8px;}
@@ -648,6 +648,10 @@
         <tr><th>Proteínas</th><td>enzimas, músculos, defensas. Monómero: aminoácido, unidos por enlaces peptídicos.</td></tr>
         <tr><th>Ácidos nucleicos</th><td>ADN y ARN, guardan la información genética. Monómero: nucleótido.</td></tr>
       </table></div>
+      <div class="analogia">
+        <span class="analogia-tag">Piénsalo así</span>
+        Un polímero es como un collar de cuentas: cada cuenta es un monómero y el collar entero es el polímero. Las proteínas son collares de aminoácidos y el polietileno es un collar de miles de moléculas de etileno.
+      </div>
     </div>
     <div class="card" data-tag="Concepto">
       <h2>Polímeros: moléculas en cadena</h2>
@@ -662,6 +666,25 @@
       <button class="calc-btn" type="button" onclick="bm_next()">Otra pregunta</button>
       <p class="var-list" id="bm-score"></p>
     </div>
+    <div class="card" data-tag="Ejemplo resuelto">
+      <h2>Paso a paso</h2>
+      <p style="color:var(--ink-soft);font-size:14.5px;margin-top:-4px;">Un polietileno tiene 1000 unidades de etileno (28,05 g/mol). ¿Cuál es su masa molar?</p>
+      <div class="pasos-resueltos">
+        <div class="paso">
+          <div class="paso-num">1</div>
+          <div><span class="paso-titulo">Identifica el dato de cada parte</span><p>n = 1000 unidades; masa molar del monómero = 28,05 g/mol.</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">2</div>
+          <div><span class="paso-titulo">Usa la fórmula</span><p>Masa del polímero ≈ n · masa molar del monómero</p></div>
+        </div>
+        <div class="paso">
+          <div class="paso-num">3</div>
+          <div><span class="paso-titulo">Calcula</span><p>1000 · 28,05 = <strong>28.050 g/mol</strong></p></div>
+        </div>
+      </div>
+    </div>
+
     <div class="card exercises" data-tag="Ejercicios">
       <h2>Ejercicios con respuesta</h2>
       <ol>
@@ -703,6 +726,16 @@
   <div class="card" style="margin-top:36px;">
     <h3>¿Para qué sirve entender esto?</h3>
     <p>Todo ser vivo y casi todos los plásticos se explican con moléculas pequeñas que se encadenan: entender eso ayuda en nutrición, medicina y ambiente.</p>
+  </div>
+
+  <div class="card faq" data-tag="FAQ">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Qué diferencia hay entre monómero y polímero?</h3>
+    <p>El monómero es la molécula pequeña que se repite; el polímero es la cadena grande que resulta de unir muchos monómeros.</p>
+    <h3>¿Por qué los plásticos tardan tanto en degradarse?</h3>
+    <p>Sus cadenas largas casi no son reconocidas por los microorganismos, que no pueden romperlas con facilidad. Por eso conviene reciclarlos.</p>
+    <h3>¿Qué enlace une a los aminoácidos?</h3>
+    <p>El enlace peptídico. Una proteína es una cadena de aminoácidos unidos por enlaces peptídicos.</p>
   </div>
 
   <div class="related">
